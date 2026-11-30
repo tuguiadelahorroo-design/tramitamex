@@ -80,6 +80,8 @@ La app oficial se llama **CFE Contigo** y está en las tiendas de aplicaciones. 
 
 ¿No tienes internet a la mano? El **071** atiende las 24 horas, todos los días del año.
 
+Si ya no tienes suministro, revisa cómo [reportar una falla de luz a CFE](/reportar-falla-de-luz-cfe/). Si te mudaste, distingue entre [contratar luz en una vivienda](/contrato-de-luz-cfe/) y [cambiar el titular de un servicio existente](/cambio-titular-cfe/).
+
 ## Cómo pagar en línea
 
 Con tu cuenta abierta, entra a consultar tu recibo y elige la opción de pago en línea. Al terminar, tu banco te manda por correo un comprobante con la fecha, la hora, el monto y el número de referencia. Guárdalo.

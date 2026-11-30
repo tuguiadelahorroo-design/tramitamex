@@ -65,6 +65,8 @@ fuentes:
 
 La **revalidación de estudios** es el trámite mediante el cual la autoridad educativa mexicana otorga **validez oficial a estudios que cursaste en el extranjero**, siempre que sean equiparables con los que se imparten dentro del **Sistema Educativo Nacional (SEN)** y tengan validez oficial en el país donde los realizaste.
 
+Si acabaste la primaria o secundaria en México y extraviaste tu certificado, el trámite es el [duplicado del certificado de educación básica](/duplicado-certificado-primaria-secundaria/). Para comprobar la validez de un programa de educación superior en México, [consulta su RVOE](/consultar-rvoe-sep/).
+
 En otras palabras: si estudiaste primaria, bachillerato, una licenciatura o un posgrado fuera de México y quieres que esos estudios "cuenten" aquí, la vía es la revalidación. Existen dos modalidades:
 
 - **Revalidación total:** reconoce un nivel educativo completo. Es la que normalmente se necesita para titularte o para tramitar la **[cédula profesional](/cedula-profesional/)**.

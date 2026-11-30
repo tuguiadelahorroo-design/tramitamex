@@ -156,6 +156,8 @@ export const CATEGORIAS: TramiteCategoria[] = [
       { nombre: 'Días de descanso obligatorio', slug: 'dias-de-descanso-obligatorio', live: true },
       { nombre: 'Unificación de cuentas Afore', slug: 'unificacion-de-cuentas-afore', live: true },
       { nombre: 'Visa de trabajo para México', slug: 'visa-de-trabajo-mexico', live: true },
+      { nombre: 'Duplicado de certificado de primaria o secundaria', slug: 'duplicado-certificado-primaria-secundaria', live: true },
+      { nombre: 'Consultar RVOE de la SEP', slug: 'consultar-rvoe-sep', live: true },
     ],
   },
   {
@@ -187,6 +189,9 @@ export const CATEGORIAS: TramiteCategoria[] = [
       { nombre: 'Queja en Profeco', slug: 'queja-profeco', live: true },
       { nombre: 'Reporte de Buró de Crédito', slug: 'reporte-buro-de-credito', live: true },
       { nombre: 'Recibo de luz CFE', slug: 'recibo-de-luz-cfe', live: true },
+      { nombre: 'Contrato de luz CFE', slug: 'contrato-de-luz-cfe', live: true },
+      { nombre: 'Reportar falla de luz a CFE', slug: 'reportar-falla-de-luz-cfe', live: true },
+      { nombre: 'Cambio de titular CFE', slug: 'cambio-titular-cfe', live: true },
     ],
   },
 ];
