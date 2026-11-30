@@ -1,20 +1,20 @@
 ---
 titulo: ETIAS y viajar a Europa
-tituloLargo: 'ETIAS y EES: qué necesitas en 2026 para viajar a Europa con pasaporte mexicano'
-tituloSeo: 'ETIAS 2026: viajar a Europa desde México'
-descripcion: 'ETIAS todavía no funciona y hoy nadie te lo puede cobrar. Lo que sí cambió en 2026 es el registro EES en la frontera. Qué necesitas para ir a Europa.'
-resumen: 'Si vas a Europa con pasaporte mexicano, hoy no necesitas visa ni ETIAS para estancias cortas. ETIAS, el permiso en línea que pedirá la Unión Europea, todavía no arranca. Lo que sí opera desde abril de 2026 es el EES: en la frontera te toman huellas y fotografía.'
+tituloLargo: 'ETIAS y EES para mexicanos: qué te piden al viajar al espacio Schengen'
+tituloSeo: 'ETIAS y EES para mexicanos: viajar a Schengen'
+descripcion: '¿Viajas al espacio Schengen con pasaporte mexicano? Revisa si necesitas ETIAS, qué registra el EES en la frontera y dónde se puede usar la app.'
+resumen: 'Para una visita corta al espacio Schengen con pasaporte mexicano, todavía no necesitas solicitar ETIAS: la Unión Europea no recibe solicitudes. El EES sí se aplica en las fronteras exteriores a quienes están sujetos al registro. La app Travel to Europe es opcional y solo funciona en los puntos que la admiten.'
 categoria: 'Identidad y documentos'
 institucion: 'union-europea'
 nivel: 'Internacional'
-costo: 'Hoy, nada (ETIAS costará €20 cuando empiece)'
-modalidad: 'En línea, solo en el sitio oficial de la UE'
-tiempo: 'Aún no aplica'
-vigencia: '3 años o hasta que venza tu pasaporte'
-urlOficial: 'https://www.eeas.europa.eu/eeas/coming-visa-free-country-and-travelling-europe_en'
-urlOficialTexto: 'Viajar a Europa desde un país exento de visa — Unión Europea'
-actualizado: 2026-10-25
-revisadoPor: 'el equipo editorial de TramitaMex'
+costo: 'Registro EES sin costo; ETIAS aún no recibe solicitudes'
+modalidad: 'EES en frontera; ETIAS se solicitará por separado'
+tiempo: 'Sin fecha exacta de inicio confirmada para ETIAS'
+vigencia: 'ETIAS ordinario: hasta 3 años cuando entre en operación'
+urlOficial: 'https://travel-europe.europa.eu/etias'
+urlOficialTexto: 'Consultar el estado oficial de ETIAS'
+publicado: 2026-10-25
+actualizado: 2026-11-26
 destacado: false
 orden: 88
 relacionados:
@@ -27,26 +27,26 @@ pasos:
   - titulo: 'Calcula cuántos días te vas a quedar'
     detalle: 'Sin visa puedes estar hasta 90 días en cualquier periodo de 180 días en el espacio Schengen.'
   - titulo: 'Prepárate para el registro EES en la frontera'
-    detalle: 'Al llegar te toman huellas y una fotografía. Puedes adelantar tus datos con la app Travel to Europe hasta 72 horas antes.'
+    detalle: 'Presenta tu pasaporte en el control de la frontera exterior. Si tu punto de cruce admite la app y tienes un pasaporte biométrico, puedes adelantar parte de la captura.'
   - titulo: 'No pagues ningún "ETIAS" todavía'
     detalle: 'El sistema aún no recibe solicitudes. Cualquier página que hoy te lo cobre no es oficial.'
-  - titulo: 'Cuando arranque ETIAS, sácalo antes de volar'
-    detalle: 'La Unión Europea anunciará la fecha con varios meses de anticipación. Se tramitará en línea y la mayoría se aprueba en minutos.'
+  - titulo: 'Consulta el estado de ETIAS antes de salir'
+    detalle: 'Revisa en el portal oficial si ya hay fecha y si la autorización estará vigente para tu destino y fecha de viaje.'
 faq:
   - pregunta: '¿Los mexicanos necesitan visa para ir a Europa?'
-    respuesta: 'No para estancias cortas en el espacio Schengen: hasta 90 días dentro de cualquier periodo de 180 días, por turismo, visitas o negocios. Para estudiar o trabajar sí necesitas una visa del país al que vas.'
+    respuesta: 'El pasaporte mexicano ordinario permite visitas cortas sin visado en el espacio Schengen, por regla general hasta 90 días en cualquier periodo de 180. Para trabajo, estudios y estancias largas, consulta las reglas del país de destino.'
   - pregunta: '¿Ya necesito el ETIAS?'
     respuesta: 'No. ETIAS todavía no está en operación y no se aceptan solicitudes. La Unión Europea dice que anunciará la fecha de inicio varios meses antes.'
   - pregunta: '¿Cuándo empieza ETIAS?'
-    respuesta: 'No hay fecha. La UE había hablado del último trimestre de 2026, pero al 25 de octubre de 2026 no ha anunciado el día de arranque.'
+    respuesta: 'El portal oficial aún no anuncia una fecha exacta ni recibe solicitudes. Consúltalo antes de viajar en vez de basarte en un calendario anterior.'
   - pregunta: '¿Cuánto va a costar?'
     respuesta: 'La Comisión Europea aprobó una cuota de €20, que sube desde los €7 planeados al inicio. Las personas menores de 18 y mayores de 70 años no pagarán.'
   - pregunta: '¿Cuánto durará el permiso?'
-    respuesta: 'Tres años, o hasta que venza el pasaporte con el que lo pediste (lo que pase primero). Si sacas pasaporte nuevo, necesitas un ETIAS nuevo.'
+    respuesta: 'La autorización ordinaria durará hasta tres años o hasta que venza el pasaporte asociado, lo que ocurra primero. No es un permiso para permanecer tres años en el destino.'
   - pregunta: '¿Qué es el EES?'
-    respuesta: 'Es el Sistema de Entradas y Salidas de la Unión Europea. Desde el 10 de abril de 2026 funciona por completo: en la frontera registran tus datos del pasaporte, una fotografía, tus huellas y las fechas en que entras y sales.'
+    respuesta: 'Es el Sistema de Entradas y Salidas. Está plenamente operativo desde el 10 de abril de 2026 en las fronteras exteriores de Schengen. Registra tus cruces y, si estás sujeto al sistema, puede recoger tu imagen facial y tus huellas según corresponda.'
   - pregunta: '¿El EES se paga o se tramita antes?'
-    respuesta: 'No se paga. Se hace en el control fronterizo al llegar, aunque puedes adelantar tus datos con la app Travel to Europe hasta 72 horas antes.'
+    respuesta: 'No se paga. El registro se completa en el control fronterizo. La app permite adelantar ciertos datos hasta 72 horas antes solo si tu punto de cruce la admite y tienes pasaporte biométrico; no sustituye el control.'
   - pregunta: '¿Tener ETIAS garantiza que me dejen entrar?'
     respuesta: 'No. Será un permiso para viajar; la decisión final la toma el agente de migración en la frontera.'
 fuentes:
@@ -58,41 +58,35 @@ fuentes:
     url: 'https://home-affairs.ec.europa.eu/news/european-travel-authorisation-etias-will-cost-eur-20-2025-07-17_en'
   - titulo: 'Travel to Europe: ETIAS y EES — Unión Europea'
     url: 'https://travel-europe.europa.eu/etias'
+  - titulo: 'App Travel to Europe: requisitos y puntos habilitados — Unión Europea'
+    url: 'https://travel-europe.europa.eu/ees/Travel-to-Europe-mobile-app'
+  - titulo: 'Preguntas frecuentes de ETIAS — Unión Europea'
+    url: 'https://travel-europe.europa.eu/etias/faq'
 ---
 
 ## Lo que necesitas hoy
 
-Para ir a Europa como turista con pasaporte mexicano no hace falta visa. Llevas tu **[pasaporte](/pasaporte/) vigente**, y en el espacio Schengen puedes quedarte **hasta 90 días dentro de cualquier periodo de 180**.
-
-Eso no ha cambiado. Lo nuevo de 2026 son dos siglas que mucha gente confunde, y con razón, porque las dos tienen que ver con cruzar la frontera europea: EES, que ya funciona, y ETIAS, que todavía no.
+Para una visita corta al **espacio Schengen** con [pasaporte mexicano](/pasaporte/) ordinario, por regla general puedes estar **hasta 90 días en cualquier periodo de 180** sin visado. Es un límite compartido entre los países del espacio, no uno por cada país. Si tu itinerario incluye un destino fuera de Schengen, consulta sus requisitos por separado. Por ejemplo, para el Reino Unido revisa la [ETA británica](https://www.gov.uk/eta).
 
 | | EES | ETIAS |
 |---|---|---|
 | ¿Qué es? | Registro de entradas y salidas en la frontera | Permiso en línea antes de viajar |
 | ¿Ya funciona? | Sí, por completo desde el 10 de abril de 2026 | No; aún no hay fecha |
 | ¿Cuánto cuesta? | Nada | €20 cuando arranque |
-| ¿Dónde se hace? | En el control fronterizo al llegar | En línea, antes de volar |
+| ¿Dónde se hace? | En el control de entrada o salida en la frontera exterior | En línea antes del viaje, cuando empiece a operar |
 
 > [!AVISO]
 > **Hoy nadie te puede vender un ETIAS.** El sistema no recibe solicitudes. Si una página te lo cobra (por muy oficial que se vea, con banderas europeas y todo), no es de la Unión Europea.
 
 ## El EES: lo que ya te toca en la frontera
 
-El Sistema de Entradas y Salidas registra a quienes no son ciudadanos de la UE y llegan para estancias cortas. La primera vez que cruces un control fronterizo te van a pedir:
+El Sistema de Entradas y Salidas registra los cruces de frontera exterior de las personas de fuera de la UE sujetas al sistema que hacen estancias cortas. La [Comisión Europea](https://home-affairs.ec.europa.eu/news/main-differences-between-ees-and-etias-what-travellers-need-know-2026-04-28_en) distingue este registro fronterizo de una autorización previa. En un primer registro, pueden captar los datos del pasaporte, una imagen facial y las huellas, según corresponda. También queda constancia del lugar y la fecha del cruce.
 
-- los datos de tu pasaporte,
-- una fotografía de tu cara,
-- tus huellas dactilares.
-
-También quedan anotadas la fecha y el lugar de cada entrada y salida. Así cuentan tus 90 días.
-
-¿Se puede adelantar algo? Sí: con la app oficial **Travel to Europe** puedes cargar tus datos hasta 72 horas antes de llegar. No se paga.
+La [app Travel to Europe](https://travel-europe.europa.eu/ees/Travel-to-Europe-mobile-app) es **opcional**. Solo sirve con pasaporte biométrico y en puntos habilitados. Si tu cruce la admite, puedes adelantar los datos que permita ese destino dentro de las **72 horas previas**. La app no reemplaza el registro fronterizo. Si el punto no aparece en la app, sigue las indicaciones del personal al llegar.
 
 ## ETIAS: qué es y por qué todavía no lo necesitas
 
-ETIAS (Sistema Europeo de Información y Autorización de Viajes) es un permiso que la Unión Europea va a pedir a las personas de países que no necesitan visa, entre ellos México, y que se va a tramitar en línea antes de abordar el avión hacia cualquiera de los 30 países donde aplicará. Todavía no existe.
-
-¿Cuándo empieza? No se sabe. La UE había hablado del último trimestre de 2026, pero al 25 de octubre de 2026 no ha anunciado el día de arranque. Lo que sí ha dicho es que avisará **con varios meses de anticipación**.
+ETIAS es una autorización previa de viaje para estancias cortas de personas exentas de visado, incluido el pasaporte mexicano ordinario, cuando se cumplan las condiciones del esquema. No es una visa ni garantiza la entrada. El [portal oficial de ETIAS](https://travel-europe.europa.eu/etias) indica que el sistema no está en operación y que aún no recibe solicitudes. No hay que solicitarlo ni pagar a un intermediario ahora.
 
 Cuando funcione, así será:
 
@@ -101,27 +95,28 @@ Cuando funcione, así será:
 | Costo | €20 (antes se habían planeado €7) |
 | Quién no paga | Menores de 18 y mayores de 70 años |
 | Vigencia | 3 años, o hasta que venza tu pasaporte |
-| Tiempo de respuesta | La mayoría se aprueba en minutos |
-| Países donde se pedirá | Los del espacio Schengen y Chipre (30 en total) |
+| Destinos | Consulta la lista de países del portal de ETIAS; no son todos los de Europa |
 
 > [!DATO]
 > El ETIAS queda ligado al pasaporte con el que lo pidas. Si renuevas pasaporte, vas a necesitar un ETIAS nuevo aunque el anterior siga vigente.
 
 ## Qué hacer mientras tanto
 
-Si ya tienes boletos, no te preocupes por ETIAS: hoy no existe. Revisa la vigencia de tu pasaporte, cuenta bien tus días (los 90 se suman entre todos los países Schengen juntos) y lleva a la mano tu reservación de hotel y tu boleto de regreso por si te los piden en migración.
-
-Unas semanas antes de salir, entra al sitio oficial **travel-europe.europa.eu**. Ahí aparecerá la fecha de ETIAS en cuanto la anuncien.
+Antes de salir, revisa el estado oficial de ETIAS, las fechas de tus estancias anteriores y los [requisitos de entrada para viajeros de fuera de la UE](https://europa.eu/youreurope/citizens/travel/entry-exit/non-eu-nationals/index_es.htm). Lleva los documentos que acrediten el motivo de tu visita y las condiciones de tu viaje, como la reserva o el boleto de regreso si corresponde.
 
 ## Si vas a estudiar o trabajar
 
-Los 90 días sin visa son para turismo, visitas y negocios. Para estudiar o trabajar necesitas la visa nacional del país al que vas; se tramita con su embajada o consulado en México, y ni el EES ni el ETIAS la sustituyen.
+Consulta al consulado del país de destino qué visa o permiso exige para tu actividad y la duración de tu estancia. El EES no concede permiso para trabajar y una autorización ETIAS no sustituye un visado de estudios o trabajo cuando se requiera.
 
 ## Errores comunes
 
 - Pagarle a una página que "tramita" el ETIAS: hoy no hay nada que tramitar.
 - Contar los 90 días por país. Se cuentan sumando todo el espacio Schengen.
-- Confundir EES con ETIAS. Uno pasa en la frontera; el otro, en línea y antes de volar.
+- Confundir la app del EES con una autorización ETIAS. El prerregistro no te autoriza a entrar ni sustituye la revisión en frontera.
 - Viajar con el pasaporte a punto de vencer: renuévalo antes.
 
 ¿De Europa sigues a Canadá o a Estados Unidos? Revisa también las guías de **[visa canadiense](/visa-canadiense/)** y **[visa americana](/visa-americana/)**.
+
+## Otras gestiones relacionadas
+
+- [ETA del Reino Unido para mexicanos](https://www.gov.uk/eta).

@@ -2,66 +2,68 @@
 titulo: Acta de nacimiento
 tituloLargo: 'Acta de nacimiento en línea: cómo descargar tu copia certificada'
 tituloSeo: 'Acta de nacimiento en línea: descárgala'
-descripcion: 'Descarga tu acta de nacimiento certificada en línea en el portal oficial gob.mx/actas. Costo por estado, paso a paso y preguntas frecuentes 2026.'
-resumen: 'La copia certificada de tu acta de nacimiento se descarga en línea en el portal oficial, con la misma validez legal que la de ventanilla. Te decimos cómo, cuánto cuesta por estado y cómo evitar sitios fraudulentos.'
+descripcion: 'Descarga tu acta de nacimiento certificada con Llave MX. Consulta el costo de tu estado y qué hacer si el acta no aparece o tiene datos incorrectos.'
+resumen: 'Para descargar una copia certificada de tu acta de nacimiento, entra a Mi Registro Civil con Llave MX. Busca el registro con la CURP o los datos de nacimiento. Antes de pagar, confirma que la vista previa sea de la persona correcta y revisa la tarifa de la entidad donde se registró.'
 categoria: 'Registro Civil'
 institucion: 'renapo'
 nivel: 'Federal'
-costo: 'Desde ~$75 (varía por estado)'
+costo: 'Varía por entidad de registro'
 modalidad: 'En línea y presencial'
-tiempo: 'Inmediato'
-vigencia: 'No caduca (suelen pedirla reciente)'
-urlOficial: 'https://www.gob.mx/actas'
-urlOficialTexto: 'Portal oficial de Actas — gob.mx'
-actualizado: 2026-06-17
-revisadoPor: 'el equipo editorial de TramitaMex'
+tiempo: 'Tras confirmarse el pago, si el acta está disponible'
+vigencia: 'Sin vencimiento; el trámite receptor puede pedirla reciente'
+urlOficial: 'https://www.miregistrocivil.gob.mx/public/actas/commons/RequisitosTramites.xhtml?idTramite=1'
+urlOficialTexto: 'Acta de nacimiento en la Plataforma Nacional del Registro Civil'
+publicado: 2026-06-17
+actualizado: 2026-11-26
 destacado: true
 orden: 5
 relacionados:
   - curp
-  - ine
-  - pasaporte
+  - correccion-de-actas
+  - registro-de-nacimiento
 pasos:
   - titulo: 'Entra al portal oficial'
-    detalle: 'Abre gob.mx/actas, el único portal oficial del Gobierno de México para obtener la copia certificada.'
-  - titulo: 'Elige el trámite Acta de nacimiento'
-    detalle: 'Selecciona el trámite de acta de nacimiento dentro del portal.'
-  - titulo: 'Identifícate con tu CURP'
-    detalle: 'Ingresa tu CURP (lo más rápido). Si no está actualizada, usa la búsqueda por datos: entidad, nombre completo, fecha de nacimiento y nombres de los padres.'
+    detalle: 'Abre Mi Registro Civil y elige Acta de nacimiento en línea.'
+  - titulo: 'Inicia sesión con Llave MX'
+    detalle: 'Usa tu cuenta de Llave MX o crea una si aún no la tienes.'
+  - titulo: 'Busca el registro'
+    detalle: 'Usa la CURP de la persona registrada o busca por nombre completo, fecha y lugar de nacimiento.'
   - titulo: 'Revisa la vista previa'
-    detalle: 'Confirma que todos los datos coincidan con el registro original antes de pagar.'
+    detalle: 'Compara los nombres, apellidos y datos del nacimiento con el registro que buscas. Si hay un error, pide orientación para corregirlo antes de pagar.'
   - titulo: 'Paga el costo de tu estado'
-    detalle: 'Selecciona la forma de pago y cubre el derecho que fija tu entidad federativa.'
+    detalle: 'Consulta el importe de la entidad donde quedó asentado el nacimiento y paga en el portal.'
   - titulo: 'Descarga tu acta en PDF'
-    detalle: 'Descarga el documento certificado, con folio único, sello electrónico de SEGOB y código QR.'
+    detalle: 'Una vez confirmado el pago, descarga y conserva el archivo certificado.'
   - titulo: 'Imprímela cuando la necesites'
-    detalle: 'Imprímela en hoja blanca tamaño carta; conserva el PDF para reimprimirla sin volver a pagar.'
+    detalle: 'Si te la piden impresa, imprime el PDF completo y verifica que el folio se lea. Conserva el archivo original.'
 faq:
   - pregunta: '¿La copia en línea tiene la misma validez que la de la oficina?'
-    respuesta: 'Sí. Tiene plena validez legal ante autoridades municipales, estatales y federales, gracias a su folio, sello electrónico de SEGOB y código QR de verificación.'
-  - pregunta: '¿Cuál es el sitio oficial y único para tramitarla?'
-    respuesta: 'gob.mx/actas (o gob.mx/ActaNacimiento). Cualquier otro sitio que no termine en gob.mx puede ser fraudulento.'
+    respuesta: 'La plataforma emite una copia digital oficial. Puedes verificarla en el servicio que enlaza el Registro Civil. Confirma qué formato y antigüedad acepta la institución que te la pide.'
+  - pregunta: '¿Cuál es el portal oficial para descargar mi acta?'
+    respuesta: 'Usa la ficha de Acta de nacimiento en línea de la Plataforma Nacional del Registro Civil, en www.miregistrocivil.gob.mx.'
+  - pregunta: '¿Necesito una cuenta de Llave MX?'
+    respuesta: 'Sí. En Mi Registro Civil tienes que iniciar sesión con Llave MX o crear una cuenta para solicitar la copia en línea.'
   - pregunta: '¿Cuánto cuesta?'
-    respuesta: 'Varía por estado, aproximadamente entre 75 y 240 pesos en 2026. El monto exacto lo fija cada entidad y se muestra antes de pagar.'
+    respuesta: 'Depende de la entidad donde se registró el nacimiento. En la ficha oficial abre Ver costos y confirma el importe antes de pagar.'
   - pregunta: '¿Necesito CURP obligatoriamente?'
-    respuesta: 'Es lo más rápido, pero si no la tienes o está desactualizada puedes buscar por datos: entidad, nombre completo, fecha de nacimiento y nombres de los padres.'
+    respuesta: 'No. También puedes buscar con el nombre completo, la fecha y el lugar de nacimiento de la persona registrada.'
   - pregunta: '¿Necesito cita para hacerlo en línea?'
-    respuesta: 'No. El trámite en línea está disponible 24/7 sin cita. La cita solo aplica para la atención presencial en el Registro Civil.'
+    respuesta: 'No para pedir la copia en línea. Si prefieres ir a una oficina, verifica si el Registro Civil de esa entidad requiere cita.'
   - pregunta: '¿El acta caduca?'
-    respuesta: 'Legalmente no caduca, pero muchas instituciones piden que tenga menos de 3 a 6 meses de emitida.'
+    respuesta: 'La ficha oficial no fija vencimiento para la copia digital. Comprueba si la institución que te la pide exige una fecha de expedición reciente.'
   - pregunta: '¿Puedo imprimirla en casa y que sea válida?'
-    respuesta: 'Sí. Se imprime en hoja blanca tamaño carta y conserva su validez mientras el folio y el código QR se verifiquen correctamente.'
+    respuesta: 'Sí. Cuando te pidan copia impresa, procura que los datos y el folio se lean completos. Conserva el PDF certificado y verifica si te piden entregarlo en formato digital.'
   - pregunta: '¿Cómo verifico que un acta digital es auténtica?'
-    respuesta: 'Escaneando el código QR o capturando el folio en los sistemas oficiales de verificación, que confirman autenticidad y coincidencia de datos.'
+    respuesta: 'Usa el folio del PDF en el servicio de verificación que enlaza la ficha oficial. La vista previa o el recibo de pago no sustituyen el documento certificado.'
 fuentes:
-  - titulo: 'Portal oficial — Acta de Nacimiento (gob.mx/actas)'
-    url: 'https://www.gob.mx/actas'
-  - titulo: 'SEGOB/RENAPO — El único portal oficial es gob.mx/ActaNacimiento'
-    url: 'https://www.gob.mx/segob/renapo/articulos/el-unico-portal-oficial-del-gobierno-de-mexico-para-obtener-la-copia-certificada-de-tu-acta-de-nacimiento-es-www-gob-mx-actanacimiento'
-  - titulo: 'Plataforma Nacional del Registro Civil — Requisitos'
+  - titulo: 'Plataforma Nacional del Registro Civil: acta de nacimiento, requisitos y costos'
     url: 'https://www.miregistrocivil.gob.mx/public/actas/commons/RequisitosTramites.xhtml?idTramite=1'
-  - titulo: 'Sistema de Verificación de Actos Registrales (CEVAR)'
+  - titulo: 'Plataforma Nacional del Registro Civil: captura de un acta existente'
+    url: 'https://www.miregistrocivil.gob.mx/public/actas/commons/RequisitosTramites.xhtml?idTramite=4'
+  - titulo: 'Registro Civil: sistema oficial de verificación por folio'
     url: 'https://cevar.registrocivil.gob.mx/eVAR/ConsultaFolio.jsp'
+  - titulo: 'Agencia de Transformación Digital y Telecomunicaciones: servicios de la plataforma nacional'
+    url: 'https://www.gob.mx/atdt/comunicacion/plataforma-nacional-del-registro-civil-consolida-el-derecho-a-la-identidad-digital'
 ---
 
 ## Qué es el acta de nacimiento
@@ -69,7 +71,7 @@ fuentes:
 El **acta de nacimiento** es el documento oficial que emite el Registro Civil para acreditar el nacimiento, la identidad y la nacionalidad de una persona en México. La **copia certificada en línea** es la versión digital (PDF) de esa acta asentada en los libros del Registro Civil.
 
 > [!DATO]
-> La copia que descargas en línea tiene **la misma validez legal** que la de ventanilla: incluye folio único de control, sello electrónico de la SEGOB y código QR para su verificación. Impresa en hoja blanca tamaño carta es válida ante cualquier autoridad municipal, estatal y federal.
+> La descarga es una **copia digital oficial**. Asegúrate de conservar el PDF completo y verifica qué formato acepta la institución que te lo solicita.
 
 Si tu bebé todavía no está registrado, el primer paso es el **[registro de nacimiento](/registro-de-nacimiento/)**: es gratuito y la primera copia del acta no cuesta.
 
@@ -84,55 +86,50 @@ Si tu bebé todavía no está registrado, el primer paso es el **[registro de na
 
 ## Requisitos
 
-- **CURP** de la persona titular del acta (la forma más rápida y segura de búsqueda).
-- Si no cuentas con CURP o no está actualizada en RENAPO, puedes buscar por datos: **entidad de registro, nombre completo, fecha de nacimiento y nombres de los padres**, tal como aparecen en el registro original.
-- Medio de pago: tarjeta de crédito o débito, referencia bancaria o pago en tienda (según el estado).
+<span id="documentos-necesarios"></span>
 
-## Documentos necesarios
-
-Para la copia certificada **en línea no se entregan documentos físicos**; solo se capturan datos. Conviene tener a la mano:
-
-- La **CURP** (impresa o el dato exacto de 18 caracteres).
-- Datos del registro: entidad, nombre completo, fecha de nacimiento y nombres de los padres.
-- Tarjeta bancaria o datos para generar la referencia de pago.
+- Una cuenta de **[Llave MX](/llave-mx/)** para iniciar sesión.
+- La **CURP** de la persona registrada o su **nombre completo, fecha y lugar de nacimiento**.
+- Un medio de pago de los que indique la plataforma.
 
 ## Costo
 
-La copia certificada en línea **sí tiene costo** y **varía según la entidad federativa**, porque cada gobierno estatal fija la tarifa. A junio de 2026 el rango aproximado va de **75 a 240 pesos**. Algunos ejemplos de referencia:
+Las copias adicionales tienen un costo que varía según la **entidad donde se registró el nacimiento**, no según el lugar donde vives hoy. En la [ficha oficial del acta de nacimiento](https://www.miregistrocivil.gob.mx/public/actas/commons/RequisitosTramites.xhtml?idTramite=1), abre **Ver costos** y confirma el importe antes de pagar.
 
-| Entidad | Costo aproximado 2026 |
-|---|---|
-| Estado de México | $86 |
-| Ciudad de México | $98 – $105 |
-| Jalisco | $121 |
-| Nuevo León | $144 |
-
-El monto exacto se muestra en el portal una vez que el sistema localiza tu registro. Solo pagas el derecho que define tu estado; el portal nacional no cobra cargos adicionales.
+El primer registro y la primera copia certificada son gratuitos. Si lo que necesitas es inscribir a tu bebé, consulta la guía de [registro de nacimiento](/registro-de-nacimiento/).
 
 ## Dónde se hace
 
-- **En línea (portal nacional oficial):** **gob.mx/actas** (también como gob.mx/ActaNacimiento). Es el **único portal oficial** del Gobierno de México para obtener la copia certificada; opera 24/7.
+- **En línea:** abre directamente la [ficha nacional de acta de nacimiento en línea](https://www.miregistrocivil.gob.mx/public/actas/commons/RequisitosTramites.xhtml?idTramite=1) e inicia con Llave MX.
 - **Presencial:** en las oficinas del **Registro Civil** de tu estado o municipio.
 
 > [!AVISO]
-> Existen sitios que imitan al portal oficial, cobran de más o roban datos. El único portal oficial termina en **gob.mx**. Verifica siempre la dirección de la página antes de pagar o capturar tus datos.
+> Para este trámite nacional, abre la ficha oficial y verifica que estés en **www.miregistrocivil.gob.mx** antes de capturar datos o pagar. TramitaMex no recibe pagos ni solicita los datos de tu acta.
 
 ## Cómo sacar cita
 
-Para la copia certificada **en línea no se requiere cita**: el trámite es inmediato y está disponible 24/7. Solo se necesita cita cuando acudes de forma **presencial** al Registro Civil; en ese caso, se agenda en el portal del Registro Civil de tu entidad (cada estado tiene su propio sistema).
+Para descargar la copia **no necesitas cita**. Si vas a una oficina, confirma en el Registro Civil de la entidad si atiende por turno o con cita.
 
 ## Tiempo de respuesta
 
-La descarga es prácticamente **inmediata** una vez confirmado el pago. Si pagas por referencia bancaria o en tienda, debes esperar a que se acredite (algunas horas) antes de descargar.
+Si el registro está disponible, podrás descargar la copia cuando se confirme el pago. Si ya pagaste y todavía no aparece la descarga, entra con tu Llave MX, consulta el estado en la plataforma y conserva el comprobante. No repitas el pago mientras el primero siga pendiente. Si no puedes aclararlo en el portal, la ATDT ofrece orientación en el **079**.
+
+### Cómo comprobar que la copia es válida
+
+Abre el [verificador oficial del Registro Civil](https://cevar.registrocivil.gob.mx/eVAR/ConsultaFolio.jsp) y usa el folio del documento descargado. La vista previa sirve para revisar a quién corresponde el registro; no es la copia certificada que vas a entregar.
 
 ## Vigencia
 
-Legalmente el acta **no caduca**: sigue siendo válida mientras el folio permanezca activo y el código QR pueda verificarse. Sin embargo, muchas instituciones (bancos, escuelas, INE, dependencias) **piden un acta reciente**, por lo general con no más de **3 a 6 meses** de antigüedad. Descarga una copia nueva poco antes del trámite que la requiera.
+La plataforma no fija una fecha de vencimiento para la copia digital. Antes de pagar otra, pregunta a la institución que la solicita si acepta tu copia o pide que sea de expedición reciente.
+
+Si vas a usarla en el extranjero y te piden apostilla, consulta [dónde apostillar tu acta](/apostilla-de-documentos/). La autoridad competente depende de qué entidad expidió el acta y puede pedir un formato distinto del PDF.
 
 ## Problemas comunes
 
-- **La CURP no aparece o está desactualizada:** usa la búsqueda por datos (entidad, nombre, fecha y nombres de los padres).
-- **Datos del acta con errores:** debe corregirse mediante una aclaración o rectificación en el Registro Civil de tu estado (trámite aparte).
-- **Sitios fraudulentos:** páginas que imitan al portal y cobran de más. Verifica que la URL sea gob.mx.
-- **El pago no se acredita:** revisa el estado de la referencia; con tarjeta suele ser inmediato, con referencia o tienda puede tardar horas.
-- **No encuentra el registro:** puede que el estado aún no tenga digitalizado ese libro; acude al Registro Civil presencial.
+- **No encuentras el acta con la CURP:** intenta la búsqueda con nombre completo, fecha y lugar de nacimiento.
+- **Ya existe un acta en papel, pero sigue sin aparecer:** consulta la [solicitud oficial de captura de un acta existente](https://www.miregistrocivil.gob.mx/public/actas/commons/RequisitosTramites.xhtml?idTramite=4) o contacta al Registro Civil donde se registró el nacimiento. La captura pide archivos del acta y de la identificación vigente del titular. Es otro trámite y su resultado es la confirmación de la captura, no la descarga de la copia certificada.
+- **La vista previa tiene datos incorrectos:** no pagues esperando que se arreglen al descargar. Compara los datos con una copia anterior y revisa cómo pedir la [corrección o aclaración del acta](/correccion-de-actas/).
+
+## Otras gestiones relacionadas
+
+- [Cómo registrar un nacimiento en el Registro Civil](/registro-de-nacimiento/).

@@ -1,154 +1,112 @@
 ---
 titulo: RFC
-tituloLargo: 'RFC: cómo sacarlo en línea con tu CURP, gratis y paso a paso'
-tituloSeo: 'RFC: sácalo en línea con tu CURP gratis'
-descripcion: 'Saca tu RFC gratis en línea con tu CURP o en oficina del SAT. Requisitos, paso a paso, cómo recuperarlo y preguntas frecuentes 2026.'
-resumen: 'El RFC es tu clave fiscal ante el SAT. Te explicamos cómo inscribirte en línea con tu CURP de forma gratuita, cómo agendar cita y cómo recuperar tu RFC si lo olvidaste.'
+tituloLargo: 'RFC: cómo inscribirte por primera vez o consultar tu clave con CURP'
+tituloSeo: 'RFC con CURP: consulta e inscripción en el SAT'
+descripcion: 'Consulta tu RFC con CURP si ya estás inscrito. Para la primera inscripción, revisa cuándo necesitas cita en el SAT y quién puede usar la Oficina Virtual.'
+resumen: 'Si ya estás registrado, puedes consultar tu RFC con la CURP en el portal del SAT. Si todavía no tienes una clave, la inscripción es un trámite distinto: se hace con cita en oficina o, para ciertos casos, por videollamada.'
 categoria: 'SAT e impuestos'
 institucion: 'sat'
 nivel: 'Federal'
 costo: 'Gratis'
-modalidad: 'En línea y presencial'
-tiempo: 'Inmediato en línea'
-vigencia: 'No caduca'
-urlOficial: 'https://www.sat.gob.mx/nuevos-contribuyentes/tramites-del-rfc'
-urlOficialTexto: 'Trámites del RFC — Portal del SAT'
-actualizado: 2026-06-17
-revisadoPor: 'el equipo editorial de TramitaMex'
+modalidad: 'Consulta en línea; inscripción con cita'
+tiempo: 'La fecha de inscripción depende de la cita'
+vigencia: 'La clave no se renueva por fecha'
+urlOficial: 'https://www.sat.gob.mx/portal/public/tramites/inscripcion-al-rfc-pf'
+urlOficialTexto: 'Inscripción al RFC de personas físicas en el SAT'
+publicado: 2026-06-17
+actualizado: 2026-11-26
 destacado: true
 orden: 2
 relacionados:
   - curp
   - constancia-de-situacion-fiscal
   - firma-electronica
+  - cita-sat
 pasos:
-  - titulo: 'Entra a Trámites del RFC'
-    detalle: 'Ingresa al Portal del SAT y abre la sección Trámites del RFC, en el apartado de Personas.'
-  - titulo: 'Elige la inscripción con CURP'
-    detalle: 'Selecciona la opción de obtención del RFC con CURP y da clic en Ejecutar en línea.'
-  - titulo: 'Captura tu CURP y tus datos'
-    detalle: 'Escribe tu CURP y los datos que pida el formulario: domicilio y, si aplica, tu actividad económica.'
-  - titulo: 'Verifica y agrega tu correo'
-    detalle: 'Revisa que toda la información sea correcta y proporciona un correo electrónico vigente.'
-  - titulo: 'Envía el trámite al SAT'
-    detalle: 'Confirma y envía tu solicitud de inscripción para que el sistema asigne tu clave.'
-  - titulo: 'Descarga tu Acuse Único de Inscripción'
-    detalle: 'Guarda o imprime el acuse: incluye tu RFC, la Cédula de Identificación Fiscal y el código QR.'
+  - titulo: 'Comprueba si ya tienes RFC'
+    detalle: 'Usa la consulta oficial del SAT con tu CURP. Si ya aparece una clave, no necesitas otra inscripción.'
+  - titulo: 'Elige la modalidad si es tu primera inscripción'
+    detalle: 'Consulta los requisitos en oficina o por Oficina Virtual, si tu caso está previsto en la ficha 3/CFF.'
+  - titulo: 'Agenda tu cita gratuita'
+    detalle: 'En CitaSAT selecciona el servicio de inscripción para persona física en la modalidad que corresponda.'
+  - titulo: 'Prepara los documentos'
+    detalle: 'Revisa la ficha de tu modalidad. Para videollamada, sigue las instrucciones del acuse para enviar los archivos.'
+  - titulo: 'Guarda el acuse de inscripción'
+    detalle: 'Si el SAT registra tu solicitud, conserva el documento donde aparece la clave que te asignó.'
 faq:
-  - pregunta: '¿Cuánto cuesta sacar el RFC?'
-    respuesta: 'Es totalmente gratuito, en línea o en oficina del SAT. No necesitas intermediarios.'
-  - pregunta: '¿Puedo sacar mi RFC sin cita?'
-    respuesta: 'Sí. Con tu CURP puedes inscribirte 100% en línea y obtener tu acuse al momento, sin acudir a una oficina.'
-  - pregunta: '¿Qué necesito para el trámite en línea?'
-    respuesta: 'Solo tu CURP vigente y un correo electrónico; no se entregan documentos físicos.'
-  - pregunta: '¿Desde qué edad puedo tramitarlo?'
-    respuesta: 'Desde los 18 años de manera general; los menores desde 16 años pueden inscribirse para percibir ingresos por salarios.'
-  - pregunta: '¿El RFC se vence o hay que renovarlo?'
-    respuesta: 'No. El RFC es permanente y no caduca; solo debes actualizar tus datos cuando cambien.'
-  - pregunta: 'Olvidé mi RFC, ¿cómo lo recupero?'
-    respuesta: 'Consúltalo con tu CURP en la herramienta oficial del SAT Consulta tu clave de RFC mediante CURP.'
-  - pregunta: '¿La inscripción por CURP me da el RFC con homoclave?'
-    respuesta: 'La consulta puede mostrar el RFC sin homoclave; para tener tu clave completa de 13 caracteres concluye la inscripción y descarga tu Constancia de Situación Fiscal.'
-  - pregunta: '¿Qué obtengo al terminar el trámite?'
-    respuesta: 'El Acuse Único de Inscripción con tu RFC, la Cédula de Identificación Fiscal y un código QR.'
+  - pregunta: '¿Puedo consultar mi RFC con la CURP?'
+    respuesta: 'Sí, si ya estás inscrito. La consulta oficial del SAT no requiere Contraseña ni e.firma y muestra la clave vinculada a la CURP. No da de alta un RFC nuevo.'
+  - pregunta: '¿Necesito cita para sacar el RFC por primera vez?'
+    respuesta: 'La ficha general de inscripción de personas físicas indica cita en oficina. La Oficina Virtual también requiere cita y solo está disponible para los casos que contempla la ficha 3/CFF.'
+  - pregunta: '¿Cuánto cuesta inscribirme al RFC?'
+    respuesta: 'La inscripción y la cita del SAT son gratuitas. No pagues a un gestor para que te reserve un horario.'
+  - pregunta: '¿Cómo confirmo mi RFC con homoclave?'
+    respuesta: 'Usa la clave que devuelve el SAT o revísala en tu acuse de inscripción, Cédula de Identificación Fiscal o Constancia de Situación Fiscal. El RFC de una persona física tiene 13 caracteres.'
+  - pregunta: '¿Puedo inscribirme a los 16 años?'
+    respuesta: 'Hay una modalidad específica para personas de 16 o 17 años que se inscriben para trabajar por salarios. Revisa sus requisitos por separado antes de agendar.'
+  - pregunta: '¿El RFC se renueva cada año?'
+    respuesta: 'No. La clave no se renueva por fecha. Lo que debes revisar es si corresponde presentar un aviso cuando cambian tus datos o actividades.'
 fuentes:
-  - titulo: 'Trámites del RFC — Portal del SAT'
-    url: 'https://www.sat.gob.mx/nuevos-contribuyentes/tramites-del-rfc'
-  - titulo: 'Obtén tu RFC con la CURP — SAT'
-    url: 'https://www.sat.gob.mx/tramites/28753/obten-tu-rfc-con-la-clave-unica-de-registro-de-poblacion-curp'
-  - titulo: 'Consulta tu clave de RFC mediante CURP — SAT'
-    url: 'https://www.sat.gob.mx/aplicacion/31274/consulta-tu-clave-de-rfc-mediante-curp'
-  - titulo: 'Portal de citas del SAT'
+  - titulo: 'SAT: inscripción en el RFC de personas físicas'
+    url: 'https://www.sat.gob.mx/portal/public/tramites/inscripcion-al-rfc-pf'
+  - titulo: 'SAT: consulta tu clave de RFC mediante CURP'
+    url: 'https://wwwmat.sat.gob.mx/aplicacion/31274/consulta-tu-clave-de-rfc-mediante-curp'
+  - titulo: 'SAT: fichas 1/CFF, 3/CFF y 10/CFF, Anexo 2 de la RMF 2026'
+    url: 'https://sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/compiladas/Compilado_Segunda_Modificacion_Anexo2_RMF2026-01102026.pdf'
+  - titulo: 'DOF del 6 de noviembre de 2026: formato 3/CFF para Oficina Virtual'
+    url: 'https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/anexos/SegundaModificacion_Anexo1_DOF-06112026.pdf'
+  - titulo: 'CitaSAT: portal oficial de citas'
     url: 'https://citas.sat.gob.mx/'
 ---
 
-## Qué es el RFC
+## ¿Ya tienes RFC o necesitas inscribirte?
 
-El **RFC** (Registro Federal de Contribuyentes) es la clave alfanumérica única que el SAT (Servicio de Administración Tributaria) asigna a toda persona física o moral que realiza actividades económicas en México. Funciona como tu identificador fiscal ante el gobierno y te vincula con tus obligaciones y derechos tributarios. La clave de persona física se compone de **13 caracteres**, incluida la homoclave.
+<span id="qué-es-el-rfc"></span><span id="para-qué-sirve"></span><span id="rfc-vs-curp-en-qué-se-diferencian"></span>
 
-> [!DATO]
-> Si ya tienes [CURP](/curp/), prácticamente ya puedes tener tu RFC: el SAT permite inscribirte en línea usando solo tu CURP, de forma gratuita y sin acudir a una oficina.
+El RFC es tu clave fiscal ante el SAT. La de una persona física tiene **13 caracteres**, incluida la homoclave. No es lo mismo que tu [CURP](/curp/), que tiene 18 caracteres. Elige el trámite según lo que necesitas:
 
-## Para qué sirve
+| Tu situación | Qué hacer |
+|---|---|
+| Ya te registraste, tu empleador lo hizo o no recuerdas si tienes RFC. | [Consulta tu clave de RFC mediante CURP](https://wwwmat.sat.gob.mx/aplicacion/31274/consulta-tu-clave-de-rfc-mediante-curp). |
+| No estás inscrito y necesitas que el SAT te asigne una clave. | Revisa la modalidad de primera inscripción y agenda una cita. |
+| Ya sabes tu RFC y te piden un PDF con tu domicilio, régimen y demás datos fiscales. | Descarga la [Constancia de Situación Fiscal](/constancia-de-situacion-fiscal/). |
 
-- Pagar impuestos, presentar declaraciones y cumplir obligaciones fiscales.
-- Emitir y recibir facturas electrónicas (CFDI).
-- Iniciar una relación laboral formal (es requisito para tu alta en el IMSS y en nómina).
-- Abrir cuentas bancarias, solicitar créditos y contratar servicios financieros.
-- Tramitar la [e.firma](/firma-electronica/) y la [Constancia de Situación Fiscal](/constancia-de-situacion-fiscal/).
+## Cómo consultar tu RFC con CURP
 
-## Requisitos
+Abre la [consulta oficial del SAT](https://wwwmat.sat.gob.mx/aplicacion/31274/consulta-tu-clave-de-rfc-mediante-curp), captura tu CURP y los demás datos que te pida. No necesitas Contraseña del SAT ni e.firma. La ficha **10/CFF** describe esta validación: si localiza un registro, el resultado muestra la clave asociada con tus datos. **No te inscribe ni emite una constancia**.
 
-- Ser persona física mayor de 18 años (menores desde 16 años pueden inscribirse para percibir ingresos por salarios).
-- Contar con **CURP** vigente.
-- Para el trámite en línea con CURP: únicamente tu CURP.
-- Para el trámite presencial: identificación oficial vigente y comprobante de domicilio.
-- Tener un correo electrónico personal vigente.
+<span id="problemas-comunes"></span>
 
-## Documentos necesarios
+Si el sistema no te identifica y crees que ya estás registrado, verifica los datos que capturaste o pide orientación al SAT antes de iniciar otra inscripción. No completes una clave de diez caracteres con letras o números inventados: usa el RFC que te asignó el SAT.
 
-- **En línea (con CURP):** solo la CURP. No se requiere presentar documentos físicos.
-- **Presencial en oficina del SAT:**
-  - CURP o acta de nacimiento certificada.
-  - Identificación oficial vigente con fotografía (INE, pasaporte, cédula profesional).
-  - Comprobante de domicilio con antigüedad no mayor a 4 meses.
-  - En su caso, poder notarial o carta poder si actúa un representante.
+Si ya tienes RFC pero tu nombre, fecha de nacimiento o CURP no coinciden con tus documentos, consulta cómo [corregir tus datos de identidad en el RFC](https://www.sat.gob.mx/portal/public/tramites/inscripcion-y-aviso-al-rfc). No necesitas volver a inscribirte.
 
-## Costo
+## Cómo inscribirte por primera vez
 
-La inscripción al RFC es **gratis**, ya sea en línea o de forma presencial en las oficinas del SAT. El trámite es directo ante la autoridad y no requiere intermediarios.
+Esta sección explica la inscripción de una persona física. Si necesitas registrar una empresa, consulta los documentos para [inscribir una persona moral en el RFC](https://www.sat.gob.mx/portal/public/tramites/inscripcion-y-avisos-rfc-pm).
 
-> [!IMPORTANTE]
-> El SAT nunca cobra por inscribir tu RFC. Si una página o un gestor te pide un pago, no es un canal oficial: realiza siempre el trámite directamente en sat.gob.mx.
+<span id="costo"></span><span id="dónde-se-hace"></span><span id="cómo-sacar-cita"></span>
 
-## Dónde se hace
+La inscripción es gratuita. Para el trámite general **1/CFF**, agenda en [CitaSAT](https://citas.sat.gob.mx/) una cita en oficina y guarda el acuse. Revisa la [guía para sacar cita](/cita-sat/) si no sabes qué servicio elegir.
 
-- **En línea (con CURP), recomendado:** desde el Portal del SAT, sección Personas, apartado Trámites del RFC. Llenas el formulario electrónico y obtienes el acuse de inscripción con la Cédula de Identificación Fiscal.
-- **Presencial:** en cualquier oficina o módulo del SAT, con cita previa.
+<span id="requisitos"></span><span id="documentos-necesarios"></span>
 
-## Cómo sacar cita
+La [ficha 1/CFF del Anexo 2](https://sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/compiladas/Compilado_Segunda_Modificacion_Anexo2_RMF2026-01102026.pdf) pide identificación oficial vigente y comprobante de domicilio, en original. Si vas en nombre de alguien más o tu caso tiene requisitos particulares, revisa en la ficha los documentos adicionales antes de acudir.
 
-La cita para acudir a una oficina del SAT se agenda **gratis** en el portal oficial de citas; no uses gestores ni intermediarios. Si no encuentras horarios, la guía de la **[cita SAT](/cita-sat/)** explica cómo funciona la Fila Virtual.
+<span id="tiempo-de-respuesta"></span>
 
-1. Entra a **citas.sat.gob.mx** y elige *Registrar cita*.
-2. Selecciona tu entidad federativa, el módulo más cercano y el servicio *Inscripción al RFC personas físicas*.
-3. Captura nombre completo, RFC (si lo tienes) y correo electrónico.
-4. Elige fecha y hora disponibles y confirma.
-5. Recibirás el comprobante en tu correo.
+El acuse de la cita o de una preinscripción no prueba que ya te asignaron la clave. Cuando el SAT confirma la inscripción, guarda el **Acuse Único de Inscripción** y tu Constancia de Situación Fiscal.
 
-> [!CONSEJO]
-> La disponibilidad de citas suele liberarse alrededor de las 7:00 a.m. (hora del centro). Recuerda que para la inscripción con CURP **no necesitas cita**, porque el trámite es 100% en línea.
+### ¿Quién puede usar la Oficina Virtual?
 
-## Tiempo de respuesta
+La ficha **3/CFF** de la RMF de 2026 contempla, entre otros casos previstos en ella, a personas físicas sin obligaciones fiscales, a quienes solo perciben ingresos por salarios o trabajo subordinado y a personas mexicanas que viven en el extranjero sin obligaciones fiscales en México.
 
-En línea la asignación del RFC es **inmediata**: al concluir el formulario se genera el acuse con tu clave al momento. En oficina con cita previa, la atención toma alrededor de 5 a 40 minutos.
+Si tu caso corresponde, agenda **una cita para videollamada**, no una cita presencial. Usa el [formato 3/CFF publicado el 6 de noviembre de 2026](https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/anexos/SegundaModificacion_Anexo1_DOF-06112026.pdf) y revisa qué documentos pide la ficha para tu situación. Envíalos por el canal oficial que indique tu cita y conéctate con las instrucciones del acuse. **Tener CURP no sustituye la cita ni la documentación**.
 
-## Vigencia
+Si tienes 16 o 17 años y la inscripción es para trabajar por salarios, revisa la guía de [RFC para menores de edad](/rfc-menores-de-edad/): el SAT tiene requisitos específicos para ese caso.
 
-El RFC **no caduca**. Una vez asignado, la clave es permanente y te acompaña de por vida; no requiere renovación. Lo que sí debe mantenerse actualizado es tu situación fiscal (domicilio, obligaciones, régimen) mediante avisos al RFC cuando cambien tus datos.
+## Después de la inscripción
 
-## Problemas comunes
+<span id="vigencia"></span>
 
-- **RFC sin homoclave (10 posiciones):** la consulta por CURP a veces arroja el RFC genérico sin homoclave. Para facturar necesitas el RFC completo de 13 caracteres, que obtienes al concluir la inscripción y descargar tu [Constancia de Situación Fiscal](/constancia-de-situacion-fiscal/).
-- **Recuperar un RFC olvidado:** usa la herramienta *Consulta tu clave de RFC mediante CURP* en el portal del SAT.
-- **RFC ya registrado o CURP ya inscrita:** ocurre cuando un empleador o tú mismo ya hicieron la inscripción. No te inscribas de nuevo; solo recupera la clave y genera tu Constancia.
-- **Errores en la CURP:** si la CURP tiene datos incorrectos, el sistema rechaza el trámite. Primero corrige tu CURP antes de inscribirte.
-- **Saturación de citas:** la disponibilidad presencial se agota rápido; intenta a primera hora o usa la Oficina Virtual del SAT. Recuerda que la inscripción con CURP no requiere cita.
-
-## RFC vs CURP: ¿en qué se diferencian?
-
-Es muy común confundir el RFC con la [CURP](/curp/), e incluso pensar que son lo mismo, pero son dos claves distintas con propósitos diferentes. La **CURP** (Clave Única de Registro de Población) es un identificador general de **toda la población** en México: la emite el RENAPO (de la Secretaría de Gobernación), tiene **18 caracteres**, es **gratuita** y la necesita cualquier persona, tenga o no actividad económica. El **RFC** (Registro Federal de Contribuyentes), en cambio, es tu clave estrictamente **fiscal** ante el SAT: la usan quienes tienen obligaciones o actividad fiscal y, para personas físicas, se compone de **13 caracteres** (incluida la homoclave).
-
-Se parecen porque el RFC de una persona física se construye a partir de los mismos datos que también dan origen a la CURP (nombre, apellidos y fecha de nacimiento), por eso comparten varias letras y números al inicio. Sin embargo, **no son la misma clave ni se tramitan en el mismo lugar**: la CURP la obtienes ante el RENAPO y el RFC ante el SAT.
-
-| Concepto | CURP | RFC |
-| --- | --- | --- |
-| Para qué sirve | Identificar a la persona ante cualquier dependencia | Identificarte como contribuyente ante el SAT |
-| Quién la emite | RENAPO (Secretaría de Gobernación) | SAT (Servicio de Administración Tributaria) |
-| Cuántos caracteres | 18 caracteres | 13 caracteres (persona física, con homoclave) |
-| Quién la necesita | Toda la población | Quien tiene obligaciones o actividad fiscal |
-| Costo | Gratis | Gratis |
-| Dónde se tramita | Portal de la CURP / oficinas del RENAPO | Portal del SAT (en línea) u oficinas del SAT |
-
-> [!CONSEJO]
-> Necesitas tu CURP para poder sacar el RFC: el SAT permite inscribirte en línea usando solo tu CURP. Además, para muchos trámites (alta laboral, bancos, becas, apoyos) te pedirán **ambas** claves, así que conviene tenerlas a la mano. Si todavía no tienes la tuya, revisa cómo obtener tu [CURP](/curp/); y si ya tienes RFC, puedes descargar tu [Constancia de Situación Fiscal](/constancia-de-situacion-fiscal/) con tus datos completos.
+Conserva la clave y el acuse. Si perdiste el comprobante de la inscripción, revisa cómo [reimprimir un acuse del RFC](https://wwwmat.sat.gob.mx/aplicacion/43824/reimprime-tus-acuses-del-rfc). Si necesitas acreditar tus datos fiscales, usa la [Constancia de Situación Fiscal](/constancia-de-situacion-fiscal/). Si también te piden la [e.firma](/firma-electronica/), revisa sus requisitos: es un trámite distinto de la inscripción al RFC.

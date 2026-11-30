@@ -1,20 +1,20 @@
 ---
 titulo: Constancia de no deudor alimentario
 tituloLargo: 'Constancia de no deudor alimentario (RNOA): cómo obtenerla gratis en línea'
-tituloSeo: 'Constancia de no deudor alimentario: gratis'
-descripcion: 'La constancia de no deudor alimentario del RNOA es gratuita y se descarga en línea con tu CURP. Varios estados ya la piden para la licencia de conducir.'
-resumen: 'Cada vez más estados piden el certificado de no inscripción en el Registro Nacional de Obligaciones Alimentarias (RNOA) para trámites como la licencia de conducir. Es gratuito, digital y se descarga con tu CURP si no apareces como deudor.'
+tituloSeo: 'Constancia de no deudor alimentario en línea'
+descripcion: 'Solicita gratis la constancia de no deudor alimentario del RNOA con tu CURP. Revisa si tu trámite pide el certificado nacional o uno estatal.'
+resumen: 'Si te piden el certificado nacional de no deudor alimentario, solicítalo gratis con tu CURP en el portal del Registro Nacional de Obligaciones Alimentarias (RNOA). Antes de descargarlo, confirma si la oficina que te lo pide acepta el certificado nacional o requiere uno estatal.'
 categoria: 'Patrimonio y legal'
 institucion: 'dif'
 nivel: 'Federal'
 costo: 'Gratis'
 modalidad: 'En línea'
-tiempo: 'Inmediato (si no estás inscrito)'
-vigencia: 'Según la fecha de emisión; pídela reciente'
+tiempo: 'Emisión automática si el sistema puede generar el certificado'
+vigencia: 'Confirma qué fecha de emisión acepta el trámite receptor'
 urlOficial: 'https://rnoa.dif.gob.mx/'
 urlOficialTexto: 'Registro Nacional de Obligaciones Alimentarias — SNDIF'
-actualizado: 2026-10-22
-revisadoPor: 'el equipo editorial de TramitaMex'
+publicado: 2026-10-22
+actualizado: 2026-11-26
 destacado: false
 orden: 72
 relacionados:
@@ -23,41 +23,39 @@ relacionados:
   - curp
 pasos:
   - titulo: 'Ten a la mano tu CURP'
-    detalle: 'Es el único dato que necesitas para hacer la consulta. Si no la recuerdas, puedes consultarla en el portal oficial de la CURP.'
+    detalle: 'El formulario público del RNOA pide tu CURP. Si no la recuerdas, consúltala primero en el portal oficial de la CURP.'
   - titulo: 'Entra al portal del RNOA'
     detalle: 'Ingresa a rnoa.dif.gob.mx, el sitio del Sistema Nacional DIF que concentra el registro.'
   - titulo: 'Captura tu CURP y consulta'
     detalle: 'El sistema revisa si apareces inscrito como persona deudora alimentaria morosa.'
   - titulo: 'Descarga tu constancia'
-    detalle: 'Si no apareces inscrito, puedes descargar al instante tu certificado de no inscripción.'
+    detalle: 'Si el sistema genera tu certificado de no inscripción, guarda el archivo completo.'
   - titulo: 'Verifica los datos del documento'
-    detalle: 'La constancia incluye tu nombre, tu CURP, la leyenda de no deudor, la fecha de emisión y un código de verificación.'
+    detalle: 'Comprueba que el nombre, la CURP y la declaración de no inscripción correspondan a tu solicitud.'
   - titulo: 'Preséntala en tu trámite'
-    detalle: 'Entrégala donde te la pidan (por ejemplo, el módulo de licencias de tu estado). Pídela con fecha reciente.'
+    detalle: 'Confirma cuál certificado acepta la oficina y qué antigüedad admite antes de llevarlo.'
 faq:
   - pregunta: '¿Qué es el RNOA?'
     respuesta: 'El Registro Nacional de Obligaciones Alimentarias es una base de datos nacional a cargo del Sistema Nacional DIF, creada por una reforma a la Ley General de los Derechos de Niñas, Niños y Adolescentes de mayo de 2023. Concentra información de personas deudoras y acreedoras de obligaciones alimentarias.'
   - pregunta: '¿Cuánto cuesta la constancia?'
     respuesta: 'Nada. Conforme a los lineamientos del registro, es público, gratuito y digital. No necesitas cita ni gestor.'
   - pregunta: '¿Qué necesito para obtenerla?'
-    respuesta: 'Solo tu CURP. Se ingresa en rnoa.dif.gob.mx y, si no apareces como persona deudora, puedes descargar la constancia al instante.'
+    respuesta: 'El formulario público que se consultó pide la CURP. Si el portal emite el certificado de no inscripción, guárdalo en PDF.'
   - pregunta: '¿Para qué trámites la piden?'
-    respuesta: 'El decreto contempla trámites como la obtención de licencias y permisos para conducir, el pasaporte y las postulaciones a cargos de elección popular. Varios estados ya la exigen para la licencia de conducir; confirma en tu entidad.'
+    respuesta: 'La ley enumera trámites que pueden requerirla, como licencias y permisos para conducir. La lista no acredita que todas las oficinas la exijan. Revisa la ficha vigente de tu trámite.'
   - pregunta: '¿Quién aparece inscrito en el registro?'
-    respuesta: 'Las personas declaradas deudoras alimentarias morosas, es decir, quienes no han pagado la pensión alimenticia que un juez les ordenó. Los tribunales superiores de justicia de los estados alimentan el registro.'
-  - pregunta: '¿Cuándo se considera que alguien es moroso?'
-    respuesta: 'El criterio lo fija cada entidad. En la Ciudad de México procede tras 90 días de incumplimiento; en el Estado de México, cuando se dejan de pagar dos meses consecutivos o cuatro pensiones, continuas o no, en un periodo de dos años.'
+    respuesta: 'El Sistema Nacional DIF integra el registro con los datos que suministran los tribunales locales. Para conocer el motivo o corregir una inscripción, acude al juzgado o tribunal que aportó el registro.'
   - pregunta: '¿Qué pasa si sí aparezco inscrito?'
-    respuesta: 'No podrás obtener la constancia y el trámite que la requiera puede negarse. La salida es regularizar el adeudo ante el juzgado que llevó tu caso y solicitar que se actualice tu situación en el registro.'
+    respuesta: 'El portal no emitirá un certificado de no inscripción si aparece un registro. Pide al juzgado que revise el expediente y señala si hubo un pago, un error de identidad o un dato pendiente de actualizar.'
   - pregunta: '¿Mi estado ya lo exige?'
-    respuesta: 'Depende. La plataforma federal opera desde 2024 y se ha ido sumando entidades. Entre las que lo han implementado se han reportado el Estado de México, Veracruz, Nuevo León, Tlaxcala, Querétaro y Baja California. Confirma siempre en la dependencia de movilidad o tránsito de tu estado.'
+    respuesta: 'Confirma en la autoridad que lleva tu trámite. Si pide un documento estatal, no supongas que el nacional lo sustituye: son registros distintos.'
 fuentes:
   - titulo: 'Registro Nacional de Obligaciones Alimentarias — SNDIF'
     url: 'https://rnoa.dif.gob.mx/'
-  - titulo: 'Lineamientos del Registro Nacional de Obligaciones Alimentarias — DIF (normateca)'
-    url: 'http://sitios.dif.gob.mx/normateca/wp-content/uploads/2023/07/Lineamientos%20Registro.pdf'
-  - titulo: 'Reforma a la Ley General de los Derechos de Niñas, Niños y Adolescentes (8 de mayo de 2023) — DOF'
-    url: 'https://dof.gob.mx/abrirPDF.php?archivo=08052023-MAT.pdf&anio=2021'
+  - titulo: 'SNDIF: modificación a los lineamientos del RNOA, numerales 11 y 15 a 16'
+    url: 'https://dof.gob.mx/2025/DIF/ModLineamientosRNOA.pdf'
+  - titulo: 'Ley General de los Derechos de Niñas, Niños y Adolescentes, artículos 135 Bis a 135 Sexties'
+    url: 'https://www.diputados.gob.mx/LeyesBiblio/pdf/LGDNNA.pdf#page=64'
   - titulo: 'Obtén tu constancia de no deudor alimentario — Poder Judicial de Nuevo León'
     url: 'https://www.pjenl.gob.mx/Registro-Deudores-Alimentarios/Constancia/'
 ---
@@ -66,29 +64,21 @@ fuentes:
 
 Es el documento que acredita que **no apareces inscrito** en el **Registro Nacional de Obligaciones Alimentarias (RNOA)**, la base de datos nacional a cargo del **Sistema Nacional DIF** que concentra la información de personas deudoras y acreedoras de pensión alimenticia.
 
-También la verás nombrada como **certificado de no inscripción** o **certificado de no deudor alimentario**.
+También la verás nombrada como **certificado de no inscripción** o **certificado de no deudor alimentario**. Lo que acredita es el resultado de la consulta nacional con los datos que los tribunales han remitido hasta ese momento. No sustituye un certificado estatal ni prueba por sí sola que no exista una obligación de alimentos.
 
 > [!DATO]
 > El RNOA nació de una **reforma a la Ley General de los Derechos de Niñas, Niños y Adolescentes** publicada el **8 de mayo de 2023**. Su objetivo es que quien incumple una pensión alimenticia enfrente consecuencias en otros trámites.
 
 ## Por qué te la están pidiendo
 
-Cada vez más estados la exigen para trámites cotidianos. El decreto contempla, entre otros:
-
-- **Licencias y permisos para conducir** (el caso más común hoy).
-- **Pasaporte**.
-- **Postulaciones a cargos de elección popular**.
+El [artículo 135 Sexties de la ley](https://www.diputados.gob.mx/LeyesBiblio/pdf/LGDNNA.pdf#page=64) prevé trámites que **pueden requerir** este certificado. Entre ellos menciona licencias, pasaporte y candidaturas. Eso no significa que debas llevarlo a todas esas citas: revisa los requisitos publicados por la autoridad que recibirá tu solicitud.
 
 > [!IMPORTANTE]
-> **No aplica igual en todo el país.** La plataforma federal opera desde 2024 y las entidades se han ido sumando. Se ha reportado su exigencia en estados como **Estado de México, Veracruz, Nuevo León, Tlaxcala, Querétaro y Baja California**. Antes de tramitar tu licencia, **confirma en la dependencia de movilidad o tránsito de tu estado** si ya te la van a pedir.
+> **Nacional y estatal no son lo mismo.** Si te piden el del RNOA, usa el portal del DIF nacional. Si la ficha exige el registro de tu entidad, sigue las instrucciones de esa autoridad. Por ejemplo, el [Poder Judicial de Nuevo León publica su propio trámite](https://www.pjenl.gob.mx/Registro-Deudores-Alimentarios/Constancia/).
 
 ## Requisitos
 
-Solo necesitas una cosa:
-
-- Tu **[CURP](/curp/)**.
-
-No se requiere cita, ni identificación adicional, ni acudir a una oficina.
+En el formulario público del RNOA, prepara tu **[CURP](/curp/)**. La solicitud nacional se hace en línea. Los [lineamientos](https://dof.gob.mx/2025/DIF/ModLineamientosRNOA.pdf) también prevén el uso de nombre, apellidos y fecha de nacimiento, pero el formulario público consultado muestra el campo CURP. No presupongas que el portal ofrece una búsqueda con esos otros datos.
 
 ## Costo
 
@@ -99,54 +89,47 @@ No se requiere cita, ni identificación adicional, ni acudir a una oficina.
 
 ## Cómo obtenerla
 
-1. Entra a **rnoa.dif.gob.mx**.
+1. Abre el [portal del RNOA del Sistema Nacional DIF](https://rnoa.dif.gob.mx/).
 2. Captura tu **CURP**.
 3. El sistema revisa si apareces inscrito como persona deudora alimentaria morosa.
-4. Si **no** apareces, descargas tu constancia **al instante**.
+4. Si el sistema emite el certificado, revisa el documento y guarda el archivo.
 
 ### Qué contiene el documento
 
 - Tu **nombre** y tu **CURP**.
-- La **leyenda** de que no eres persona deudora.
-- La **fecha de emisión**.
-- Un **código de verificación** para comprobar su autenticidad.
+- La **declaración de no inscripción**. Verifica también los datos de emisión que aparezcan en el documento.
 
 > [!CONSEJO]
-> Descárgala **el mismo día o pocos días antes** de tu trámite. Como lleva fecha de emisión, algunas oficinas no aceptan constancias viejas.
+> Antes de descargar otra, pregunta qué antigüedad acepta la oficina que la solicita. Las condiciones del portal y los requisitos de una convocatoria u oficina no son lo mismo.
 
 ## Quién aparece en el registro
 
 Se inscribe a las personas declaradas **deudoras alimentarias morosas**: quienes **no han pagado la pensión alimenticia que un juez les ordenó**. Son los **tribunales superiores de justicia** de cada estado los que alimentan el registro.
 
-El criterio para considerar la morosidad **lo define cada entidad**:
-
-| Entidad | Cuándo procede la inscripción |
-|---|---|
-| Ciudad de México | Tras **90 días** de incumplimiento |
-| Estado de México | **2 meses consecutivos** o **4 pensiones** (continuas o no) en 2 años |
+Para consultar qué entidades aportan datos, abre la lista de estados en el propio portal. No uses un listado antiguo para decidir si el resultado nacional cubre tu caso.
 
 ## Qué hacer si sí apareces inscrito
 
-Si el sistema te marca como deudor, **no podrás descargar la constancia** y el trámite que la requiera puede negarse. El camino es:
+Si el sistema te muestra una inscripción, no emitirá una constancia de no inscripción. Para saber por qué apareces o corregir un dato, sigue esta ruta:
 
 1. **Acudir al juzgado** que llevó tu caso de **[pensión alimenticia](/pension-alimenticia/)**.
-2. **Regularizar el adeudo** o acreditar los pagos que ya hiciste.
-3. Solicitar que se **actualice tu situación** en el registro.
+2. Llevar el expediente y, si corresponde, los comprobantes de los pagos que ya hiciste.
+3. Pedir que te indiquen si procede **actualizar tu situación** en el registro. Los lineamientos asignan a los tribunales la responsabilidad de actualizar los datos.
 
 > [!AVISO]
 > Si crees que apareces por error (por ejemplo, ya pagaste y no se actualizó), reúne tus comprobantes de pago y acude al juzgado. La corrección no es automática: hay que solicitarla.
 
 ## Tiempo de respuesta
 
-Si no estás inscrito, la descarga es **inmediata**. No hay plazos de espera ni resolución que aguardar.
+La ley prevé la **emisión automática** del certificado gratuito. Si el formulario no carga o no puedes descargar el archivo, eso no demuestra que exista una inscripción. Verifica que entraste al portal correcto y consulta con la autoridad que te pide el documento qué hacer si el sistema sigue sin responder.
 
 ## Problemas comunes
 
 - **CURP con errores:** si tu CURP tiene datos incorrectos, corrígela primero; la consulta se hace con ese dato.
-- **Creer que aplica en todo el país:** aún no. Confirma si tu estado ya lo exige.
-- **Llevarla con fecha vieja:** descárgala reciente.
+- **Dar por hecho que es un requisito universal:** confirma si la autoridad lo pide para tu trámite.
+- **No revisar la fecha solicitada:** consulta si la autoridad admite la constancia que ya tienes.
 - **Confundirla con un certificado estatal:** algunos poderes judiciales emiten su propia constancia local. Si tu estado te pide una específica, pregunta cuál aceptan.
 - **Pagar por ella:** es gratuita, siempre.
 
 > [!CONSEJO]
-> Si vas a tramitar tu **[licencia de conducir](/licencia-de-conducir/)** en un estado que ya la pide, descarga la constancia **antes** de agendar tu cita. Es de los requisitos que más gente descubre ya estando en el módulo.
+> Si vas a tramitar tu **[licencia de conducir](/licencia-de-conducir/)**, confirma si requieren este certificado antes de agendar. Si lo piden, verifica cuál de los dos registros aceptan y en qué formato.

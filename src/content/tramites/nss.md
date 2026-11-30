@@ -2,19 +2,19 @@
 titulo: NSS (Número de Seguro Social)
 tituloLargo: 'NSS: cómo obtener o consultar tu Número de Seguro Social del IMSS'
 tituloSeo: 'NSS: obtener y consultar tu número IMSS'
-descripcion: 'Obtén o consulta tu NSS del IMSS gratis en línea solo con tu CURP. Requisitos, paso a paso, qué hacer si lo olvidaste y preguntas frecuentes 2026.'
-resumen: 'El NSS es tu número permanente de 11 dígitos ante el IMSS. Te explicamos cómo obtenerlo o localizarlo gratis en línea solo con tu CURP, y qué hacer si tienes un NSS duplicado.'
+descripcion: 'Obtén o localiza gratis tu NSS del IMSS con tu CURP y correo electrónico. Conoce qué hacer si aparecen dos números o necesitas verificar tu vigencia.'
+resumen: 'Puedes obtener o recuperar tu Número de Seguridad Social gratis en el portal del IMSS con tu CURP y correo electrónico. Si ya tenías un NSS, el trámite busca localizarlo, no darte otro. Tener ese número no significa que hayas quedado dado de alta para recibir atención médica.'
 categoria: 'IMSS, ISSSTE y salud'
 institucion: 'imss'
 nivel: 'Federal'
 costo: 'Gratis'
-modalidad: 'En línea'
-tiempo: 'Inmediato'
+modalidad: 'En línea, en la app o en ventanilla IMSS'
+tiempo: 'En línea al completarse la validación; las aclaraciones son aparte'
 vigencia: 'Permanente'
 urlOficial: 'https://serviciosdigitales.imss.gob.mx/gestionAsegurados-web-externo/asignacionNSS'
 urlOficialTexto: 'Asignación o localización de NSS — IMSS'
-actualizado: 2026-06-17
-revisadoPor: 'el equipo editorial de TramitaMex'
+publicado: 2026-06-17
+actualizado: 2026-11-26
 destacado: true
 orden: 4
 relacionados:
@@ -28,27 +28,27 @@ pasos:
     detalle: 'Escribe tu CURP; ten a la mano un correo electrónico válido.'
   - titulo: 'Confirma tu correo'
     detalle: 'Escribe y confirma tu correo electrónico personal; quedará asociado a tu CURP.'
-  - titulo: 'Valida el captcha y acepta términos'
-    detalle: 'Ingresa el código de verificación, acepta los términos y da clic en continuar.'
+  - titulo: 'Completa las validaciones del portal'
+    detalle: 'Sigue las indicaciones en pantalla y revisa tu correo si el IMSS te envía una confirmación.'
   - titulo: 'El sistema asigna o localiza tu NSS'
-    detalle: 'De forma inmediata, el IMSS te asigna un NSS si no tenías, o localiza el que ya existía.'
+    detalle: 'Si el portal valida los datos, asigna un NSS a quien no lo tenía o muestra el número ya registrado.'
   - titulo: 'Descarga tu documento'
-    detalle: 'Descarga e imprime el documento con tu NSS; también llegará la confirmación a tu correo.'
+    detalle: 'Descarga el documento que genere el IMSS y verifica que el nombre y la CURP correspondan a la solicitud.'
 faq:
   - pregunta: '¿Cuántos dígitos tiene el NSS?'
     respuesta: 'El NSS tiene 11 dígitos.'
   - pregunta: '¿Tiene algún costo obtener mi NSS?'
     respuesta: 'No, es totalmente gratuito en línea, en la app y de forma presencial.'
-  - pregunta: '¿Puedo obtenerlo solo con mi CURP?'
-    respuesta: 'Sí, en línea basta tu CURP y un correo electrónico válido.'
+  - pregunta: '¿Qué necesito para obtenerlo en línea?'
+    respuesta: 'El IMSS pide tu CURP y un correo electrónico válido. No es un trámite con la CURP sola.'
   - pregunta: '¿El NSS cambia si cambio de trabajo?'
     respuesta: 'No. Es único y permanente; te acompaña toda la vida laboral, sin importar cuántos patrones tengas.'
   - pregunta: '¿Qué hago si no recuerdo mi NSS?'
     respuesta: 'Localízalo en línea con tu CURP y correo en el portal de Servicios Digitales del IMSS; no se genera uno nuevo, solo se localiza el que ya tienes.'
   - pregunta: '¿Necesito cita para tramitarlo?'
-    respuesta: 'No para el trámite en línea (es inmediato, 24/7). Solo si decides acudir presencialmente.'
+    respuesta: 'No necesitas cita para el trámite en línea. La ficha también señala atención directa en ventanilla de Afiliación y Cobranza. Confirma el horario de la oficina si vas a acudir.'
   - pregunta: '¿Qué hago si tengo dos NSS (duplicado)?'
-    respuesta: 'Acude a la Subdelegación del IMSS a solicitar la unificación de tu NSS con tus documentos de identidad.'
+    respuesta: 'Solicita la regularización de datos del asegurado. Reúne los documentos donde aparecen ambos números; no elijas uno por tu cuenta ni pidas otro.'
   - pregunta: '¿El NSS es lo mismo que la CURP?'
     respuesta: 'No. La CURP la emite RENAPO para identificación general; el NSS lo asigna el IMSS para la seguridad social.'
 fuentes:
@@ -60,6 +60,8 @@ fuentes:
     url: 'https://www.imss.gob.mx/faq/no-recuerdo-mi-nss'
   - titulo: 'IMSS Digital'
     url: 'https://www.imss.gob.mx/imssdigital'
+  - titulo: 'IMSS-02-012: regularización o corrección de datos del asegurado'
+    url: 'https://www.imss.gob.mx/tramites/imss02012'
 ---
 
 ## Qué es el NSS
@@ -72,11 +74,12 @@ El **Número de Seguridad Social (NSS)** es la clave de **11 dígitos** que el I
 ## Para qué sirve
 
 - Identificarte ante el IMSS como trabajador o asegurado.
-- Recibir atención médica y servicios del IMSS (alta de derechohabiente).
 - Que tu patrón te dé de alta y se registren tus semanas cotizadas.
 - Acumular aportaciones para tu [pensión](/pension-imss/) y tu cuenta [Afore](/afore/).
 - Registrar a tus beneficiarios y solicitar prestaciones (incapacidades, guarderías).
 - Como requisito en empleos, escuelas y créditos [Infonavit](/infonavit/).
+
+El NSS identifica tu registro, pero **no acredita que tengas servicio médico activo**. Si tu escuela o trabajo ya te registró y quieres saber si puedes recibir atención, solicita la [Constancia de Vigencia de Derechos](/vigencia-de-derechos-imss/).
 
 ## Requisitos
 
@@ -121,11 +124,11 @@ Los requisitos cambian según el canal que elijas:
 
 ## Cómo sacar cita
 
-Para obtener el NSS en línea **no se necesita cita**: el servicio es inmediato y está disponible las 24 horas. Solo si acudes de forma presencial puedes agendar cita en el portal de citas del IMSS o llamar al 800 623 2323; aun así, la asignación o localización del NSS también puede atenderse directamente en la ventanilla de Afiliación y Cobranza.
+Para obtener el NSS en línea **no se necesita cita**. Si el portal no valida tus datos, la [ficha IMSS-02-008](https://www.imss.gob.mx/tramites/imss02008/) también indica atención directa en ventanilla de una Subdelegación u Oficina Auxiliar de Afiliación y Cobranza. Revisa el horario y qué documentos llevar antes de salir.
 
 ## Tiempo de respuesta
 
-**Inmediato.** En línea obtienes el NSS al instante una vez validada tu CURP y tu correo. De forma presencial también se entrega el mismo día.
+Si la validación en línea termina correctamente, puedes guardar el documento que genere el sistema. Si hay diferencias entre tus datos o aparecen dos números, la regularización es un trámite distinto y no conviene seguir intentando una asignación.
 
 ## Vigencia
 
@@ -135,6 +138,6 @@ Para obtener el NSS en línea **no se necesita cita**: el servicio es inmediato 
 
 - **Datos que no coinciden con la CURP:** si tu CURP tiene errores o no está actualizada en RENAPO, el sistema no podrá validarla; primero corrige tu CURP y vuelve a intentar.
 - **No aparece o no genera el NSS en línea:** suele deberse a inconsistencias en tus datos o a que ya existe un registro; acude presencialmente a Afiliación y Cobranza con tu acta, identificación y CURP.
-- **NSS duplicado:** si tienes más de un NSS, acude a la Subdelegación para la unificación, llevando documentos que acrediten tu identidad.
+- **NSS duplicado o registro con datos de otra persona:** consulta la [regularización de datos del asegurado](https://www.imss.gob.mx/tramites/imss02012). Ten a la mano un documento del IMSS, de una institución pública o de tu empleador donde aparezca el número. Indica si encontraste dos números para que el IMSS determine cuál corresponde.
 - **No recuerdas tu NSS:** consúltalo en línea con tu CURP y correo; no se genera uno nuevo, solo se localiza el que ya tienes.
-- **Correo ya asociado a otra CURP:** usa una cuenta de correo personal y única; un correo ya ligado a otra CURP puede impedir el registro.
+- **El portal no acepta el correo:** verifica que esté bien escrito y que tengas acceso. Si indica que está ligado a otro registro y no consigues continuar, consulta al IMSS.

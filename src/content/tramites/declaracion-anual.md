@@ -1,20 +1,20 @@
 ---
 titulo: Declaración anual
 tituloLargo: 'Declaración anual de personas físicas (SAT): quién y cómo presentarla'
-tituloSeo: 'Declaración anual SAT: quién y cómo'
-descripcion: 'Declaración anual 2026 ante el SAT: quiénes están obligados, fecha límite (30 de abril), deducciones personales, saldo a favor y cómo presentarla en línea.'
-resumen: 'La declaración anual es el cálculo de tus impuestos del año ante el SAT. Te explicamos quién está obligado, la fecha límite, las deducciones personales que reducen tu pago y cómo presentarla en línea para obtener tu saldo a favor.'
+tituloSeo: 'Declaración anual SAT: quién debe presentarla'
+descripcion: 'Revisa si debes presentar la declaración anual del SAT como persona física, qué ejercicio elegir y cómo distinguir el acuse de una devolución.'
+resumen: 'Como persona física, la regla general es presentar la declaración anual del ISR en abril del año siguiente al ejercicio. Revisa primero qué ingresos tuviste y qué excepciones te aplican. Presentar la declaración no garantiza que el SAT apruebe una devolución.'
 categoria: 'SAT e impuestos'
 institucion: 'sat'
 nivel: 'Federal'
 costo: 'Gratis'
 modalidad: 'En línea'
-tiempo: 'Inmediato (envío)'
-vigencia: 'Anual (personas físicas: al 30 de abril)'
+tiempo: 'El acuse de envío no es una resolución de devolución'
+vigencia: 'Ejercicio anual; regla general: abril del año siguiente'
 urlOficial: 'https://www.sat.gob.mx/minisitio/DeclaracionAnual/index.html'
 urlOficialTexto: 'Declaración Anual — Portal del SAT'
-actualizado: 2026-06-21
-revisadoPor: 'el equipo editorial de TramitaMex'
+publicado: 2026-06-21
+actualizado: 2026-11-30
 destacado: true
 orden: 25
 relacionados:
@@ -27,7 +27,7 @@ pasos:
   - titulo: 'Entra a Declaración Anual'
     detalle: 'Ingresa al Portal del SAT, sección Declaración Anual de personas físicas.'
   - titulo: 'Autentícate'
-    detalle: 'Entra con tu RFC y contraseña o con tu e.firma. Para devoluciones grandes te pedirán e.firma.'
+    detalle: 'Entra con tu RFC y Contraseña o e.firma. Revisa qué firma exige el aplicativo para tu declaración y, si corresponde, para la devolución.'
   - titulo: 'Revisa la información precargada'
     detalle: 'El SAT precarga tus ingresos y retenciones a partir de tus CFDI. Verifica que todo sea correcto.'
   - titulo: 'Captura tus deducciones personales'
@@ -35,70 +35,71 @@ pasos:
   - titulo: 'Revisa el resultado y envía'
     detalle: 'El sistema calcula si te resulta saldo a favor o a cargo. Revisa y envía tu declaración; guarda el acuse.'
   - titulo: 'Solicita tu devolución (si hay saldo a favor)'
-    detalle: 'Registra tu CLABE para que el SAT deposite tu saldo a favor de forma automática.'
+    detalle: 'Verifica si cumples las reglas de devolución automática del ejercicio. Si no aplican, revisa la opción de solicitud manual. Usa una CLABE activa a tu nombre cuando corresponda.'
 faq:
   - pregunta: '¿Cuándo es la fecha límite?'
-    respuesta: 'Para personas físicas, el 30 de abril. Para personas morales, el 31 de marzo. Después de la fecha pueden generarse multas y recargos.'
+    respuesta: 'El artículo 150 de la Ley del ISR establece abril del año siguiente para personas físicas. La anual del ejercicio 2025 se presentó en abril de 2026. No uses el calendario de un ejercicio para otro.'
   - pregunta: '¿Quién está obligado a presentarla?'
-    respuesta: 'Quienes tuvieron ingresos por honorarios, arrendamiento, actividad empresarial o plataformas digitales; quienes tuvieron dos o más patrones; quienes superaron $400,000 de ingresos anuales; quienes dejaron de trabajar antes del 31 de diciembre; o quienes recibieron ingresos del extranjero o sin retención.'
+    respuesta: 'Depende del régimen y de los ingresos del ejercicio. En salarios, la ley prevé, entre otros supuestos, ingresos por salarios mayores a $400,000 o dos empleadores simultáneos. Hay excepciones y facilidades según el caso.'
   - pregunta: '¿Cuánto cuesta presentarla?'
     respuesta: 'Es gratis en el Portal del SAT. No necesitas pagar a un gestor para presentarla, aunque puedes apoyarte en un contador si tu caso es complejo.'
   - pregunta: '¿Qué necesito para presentarla?'
-    respuesta: 'Tu RFC y contraseña o e.firma. Si tu saldo a favor es elevado, el SAT exige e.firma para autorizar la devolución.'
+    respuesta: 'Ten a la mano el RFC, Contraseña o e.firma, y tus CFDI y comprobantes. Si pides devolución, comprueba las reglas de firma y cuenta bancaria para ese ejercicio.'
   - pregunta: '¿Qué deducciones personales puedo aplicar?'
     respuesta: 'Gastos médicos, dentales y hospitalarios; colegiaturas (con topes); gastos funerarios; intereses reales de tu crédito hipotecario; donativos; primas de seguros de gastos médicos y aportaciones voluntarias al retiro, entre otras, conforme a los límites de ley.'
   - pregunta: '¿Cómo me devuelven el saldo a favor?'
-    respuesta: 'Si tienes saldo a favor y registras tu CLABE, el SAT realiza la devolución de forma automática a tu cuenta, normalmente en unos días o semanas.'
-  - pregunta: '¿Qué multa hay por no presentarla?'
-    respuesta: 'Si la presentas tarde de forma voluntaria, la multa va de aproximadamente $1,810 a $22,400. Si el SAT te requiere primero, puede llegar hasta cerca de $44,790.'
+    respuesta: 'El saldo a favor no es un depósito aprobado. Revisa si cumples las condiciones y fechas de la devolución automática. Si no, consulta si corresponde solicitarla por el Formato Electrónico de Devoluciones (FED).'
+  - pregunta: '¿Qué hago si ya pasó el plazo?'
+    respuesta: 'Si estabas obligado, presenta la declaración del ejercicio pendiente. Si resulta un impuesto a cargo o ya recibiste un requerimiento, consulta el importe y las instrucciones con el SAT; no hay una multa única para todos los casos.'
   - pregunta: '¿Los asalariados deben declarar?'
-    respuesta: 'No siempre. Si solo tuviste un patrón todo el año y no rebasaste $400,000, normalmente tu patrón ya hizo el cálculo. Aun así, puedes presentarla para recuperar un saldo a favor.'
+    respuesta: 'No siempre. Revisa si tuviste otros ingresos, empleadores simultáneos o si optaste por presentar la declaración tú mismo. El SAT publica los supuestos de obligación y las facilidades por ejercicio.'
 fuentes:
   - titulo: 'Declaración Anual — Portal del SAT'
     url: 'https://www.sat.gob.mx/minisitio/DeclaracionAnual/index.html'
-  - titulo: 'Declaración Anual de personas físicas — gob.mx/SAT'
-    url: 'https://www.gob.mx/sat'
+  - titulo: 'SAT: quién debía presentar la anual de personas físicas del ejercicio 2025'
+    url: 'https://www.sat.gob.mx/minisitio/DeclaracionAnual/Personas/quienes_deben_presentarla.html'
+  - titulo: 'SAT: artículo 150 de la Ley del ISR, plazo y condiciones'
+    url: 'https://wwwmat.sat.gob.mx/articulo/83662/articulo-150'
+  - titulo: 'SAT: artículo 98 de la Ley del ISR, obligaciones de asalariados'
+    url: 'https://wwwmatnp.sat.gob.mx/articulo/13437/articulo-98'
+  - titulo: 'SAT: artículo 182 del Reglamento de la Ley del ISR, excepción por dejar el empleo'
+    url: 'https://wwwmat.sat.gob.mx/articulo/96718/articulo-182'
+  - titulo: 'SAT: devolución automática y manual para el ejercicio 2025'
+    url: 'https://www.sat.gob.mx/minisitio/DeclaracionAnual/Personas/beneficios_mejoras.html'
 ---
 
 ## Qué es la declaración anual
 
-La **declaración anual** es el documento con el que informas al SAT tus ingresos, gastos y retenciones de todo un año para calcular tus impuestos. Como resultado puede salirte un **saldo a favor** (el SAT te devuelve dinero) o un **saldo a cargo** (debes pagar). Aplica para personas físicas y morales inscritas en el [RFC](/rfc/).
+Esta guía se centra en personas físicas. Para declarar a nombre de una empresa, usa la [guía de declaración anual de personas morales](https://www.sat.gob.mx/minisitio/DeclaracionAnual/Empresas/index.html), con sus propios formularios, datos y plazos.
+
+La **declaración anual** reporta tus ingresos, retenciones y deducciones del ejercicio para determinar el ISR. Puede resultar un impuesto a pagar, un saldo a favor o ningún importe por pagar. Puedes ubicar tu clave en la [guía de RFC](/rfc/) antes de iniciar.
 
 > [!IMPORTANTE]
-> La fecha límite para **personas físicas es el 30 de abril** (para morales, el 31 de marzo). Presentarla tarde genera multas y recargos, así que no la dejes para el último día.
+> Separa **ejercicio declarado** y **año de presentación**. Los ingresos de 2025 se declararon en abril de 2026 por regla general. Para los ingresos de 2026, el [artículo 150](https://wwwmat.sat.gob.mx/articulo/83662/articulo-150) marca abril del año siguiente; verifica el calendario y las facilidades del SAT cuando se publiquen.
 
 ## Para qué sirve
 
 - Cumplir con tu obligación fiscal anual.
-- **Recuperar un saldo a favor** mediante la [devolución automática](/devolucion-impuestos-sat/).
+- Identificar un saldo a favor y revisar si corresponde [solicitar su devolución](/devolucion-impuestos-sat/).
 - Aplicar tus **deducciones personales** para pagar menos impuesto.
 - Mantener tu situación fiscal en orden (útil para créditos y trámites).
 
 ## Quién está obligado
 
-Debes presentarla, entre otros casos, si durante el año:
+Para salarios, consulta el [artículo 98 de la Ley del ISR](https://wwwmatnp.sat.gob.mx/articulo/13437/articulo-98). Si tuviste otros ingresos, no decidas usando solo el límite salarial:
 
-- Tuviste ingresos por **honorarios, arrendamiento, actividad empresarial** o **plataformas digitales**.
-- Trabajaste para **dos o más patrones** (aunque no al mismo tiempo).
-- Superaste **$400,000** de ingresos anuales.
-- Dejaste de laborar antes del 31 de diciembre.
-- Recibiste ingresos **del extranjero** o sin retención de ISR.
-
-En resumen, así queda la obligación según tu situación:
-
-| Tu situación en el año | ¿Debes declarar? |
+| Tu situación en el ejercicio | Qué revisar |
 |---|---|
-| Un solo patrón, solo salarios y hasta $400,000 | No es obligatorio (puedes hacerlo por el saldo a favor) |
-| Ingresos anuales mayores a $400,000 | Sí |
-| Dos o más patrones | Sí |
-| Honorarios, arrendamiento, negocio o plataformas digitales | Sí |
-| Dejaste de trabajar antes del 31 de diciembre | Sí |
-| Ingresos del extranjero o sin retención de ISR | Sí |
+| Solo salarios de un patrón y hasta $400,000 | Puede no haber obligación. Revisa si tu caso cumple la facilidad o si tienes otro motivo para declarar. |
+| Más de $400,000 por salarios o dos empleadores simultáneos | Son supuestos de obligación del artículo 98. Tener dos empleos sucesivos no es lo mismo que tenerlos al mismo tiempo. |
+| Dejaste de trabajar antes del 31 de diciembre | Revisa la excepción del [artículo 182 del Reglamento](https://wwwmat.sat.gob.mx/articulo/96718/articulo-182), prevista para ciertos casos de salarios en México sin empleadores simultáneos y dentro del límite. |
+| Honorarios, arrendamiento, actividad empresarial o plataformas | Identifica tu régimen y si los pagos son provisionales o definitivos. El tratamiento no es igual para todos. |
+| RESICO de personas físicas | La [guía del SAT para 2025](https://www.sat.gob.mx/minisitio/DeclaracionAnual/Personas/quienes_deben_presentarla.html) explica cuándo pueden quedar relevados por los ingresos de ese régimen. Revisa aparte otros ingresos y el ejercicio correspondiente. |
 
 ## Requisitos
 
 - **RFC** vigente.
-- **[Contraseña](/contrasena-sat/)** del SAT **o** **[e.firma](/firma-electronica/)** (la e.firma es obligatoria para autorizar devoluciones elevadas).
+- **[Contraseña](/contrasena-sat/)** o **[e.firma](/firma-electronica/)**, según la operación y las reglas del ejercicio.
 - Tus **[CFDI](/facturar-cfdi/)** de ingresos y de deducciones personales.
 - **CLABE** interbancaria a tu nombre (para el saldo a favor).
 
@@ -113,31 +114,31 @@ En resumen, así queda la obligación según tu situación:
 Presentar la declaración anual es **gratis** en el Portal del SAT.
 
 > [!DATO]
-> Las **deducciones personales** (gastos médicos, colegiaturas, intereses hipotecarios, etc.) reducen la base sobre la que pagas ISR. Bien aplicadas, suelen convertir tu declaración en un **saldo a favor** que el SAT te devuelve.
+> Si debes pagar ISR, el pago es distinto del envío gratuito. Verifica las deducciones que tu régimen permite: no todos los gastos se deducen y una deducción no garantiza saldo a favor.
 
 ## Dónde se hace
 
-**En línea**, en el Portal del SAT (minisitio de Declaración Anual). No necesitas acudir a una oficina; el sistema está disponible durante la temporada de declaraciones.
+**En línea**, en el [minisitio del SAT](https://www.sat.gob.mx/minisitio/DeclaracionAnual/index.html). Selecciona **Personas** y comprueba el año del ejercicio antes de abrir el formulario. Si el SAT ya precargó datos, compáralos con tus CFDI antes de enviar.
 
 ## Cómo sacar cita
 
-**No se requiere cita** para presentarla en línea. El SAT abre atención presencial y amplía horarios en la temporada (abril), pero la vía recomendada es la digital.
+**No se requiere cita** para enviarla por el portal. Si necesitas orientación presencial, consulta los horarios y servicios vigentes del SAT.
 
 ## Tiempo de respuesta
 
-El **envío** de la declaración es inmediato (obtienes tu acuse al momento). La **devolución** del saldo a favor suele tardar de unos días a algunas semanas, según el monto y si tus datos están en orden.
+Guarda el **acuse de presentación**. No sustituye el comprobante de pago ni confirma una devolución. La facilidad automática del ejercicio 2025 tuvo como fecha límite el **31 de julio de 2026**, según el [minisitio del SAT](https://www.sat.gob.mx/minisitio/DeclaracionAnual/Personas/beneficios_mejoras.html). Si estás fuera de esa facilidad o no recibiste el saldo, revisa el estado y si corresponde solicitar la devolución mediante el **FED**; no vuelvas a enviar la declaración solo porque no viste un depósito.
 
 ## Vigencia
 
-Es un trámite **anual**. Cada año presentas la declaración del ejercicio anterior dentro del plazo (personas físicas, al 30 de abril).
+El acuse corresponde a un **ejercicio específico**. Conserva el PDF de la declaración, el acuse y, si pagaste, el comprobante bancario. Una declaración de otro año no cubre el ejercicio pendiente.
 
 ## Problemas comunes
 
 - **Datos precargados incorrectos:** revisa que tus ingresos y retenciones coincidan con tus constancias; corrige antes de enviar.
 - **Saldo a favor rechazado o en revisión:** suele deberse a CLABE equivocada, datos que no coinciden o deducciones sin CFDI válido.
-- **No tienes e.firma y la necesitas:** tramítala en el SAT antes de declarar si esperas una devolución elevada.
+- **No tienes e.firma:** revisa primero qué credencial admite el aplicativo para tu caso. No des por hecho que el monto por sí solo determina cómo firmar.
 - **Deducciones que no aplican:** verifica que el gasto sea deducible y esté pagado con medios autorizados (no en efectivo, según el caso).
-- **Presentación tardía:** si ya pasó el 30 de abril, preséntala cuanto antes para reducir multas y recargos.
+- **Presentación tardía:** confirma el ejercicio y si quedó una obligación pendiente. Si debes pagar ISR, revisa el importe actualizado que corresponda en el SAT.
 
 > [!CONSEJO]
-> Antes de enviar, descarga el **detalle de tus deducciones** y revisa el cálculo. Si tu caso es complejo (varias fuentes de ingreso o negocio), apóyate en un contador de confianza: el trámite es gratis, pero un buen cálculo evita errores y maximiza tu saldo a favor.
+> Antes de enviar, revisa ingresos, retenciones y deducciones. Si no sabes si un ingreso es acumulable o un pago ya es definitivo, confirma el tratamiento antes de presentar.

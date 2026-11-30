@@ -2,19 +2,19 @@
 titulo: e.firma (firma electrónica)
 tituloLargo: 'e.firma del SAT: cómo obtenerla o renovarla (antes FIEL)'
 tituloSeo: 'e.firma del SAT: obtenerla o renovarla'
-descripcion: 'Obtén o renueva tu e.firma del SAT gratis. Primera vez es presencial con cita; renovación en línea con SAT ID. Requisitos, paso a paso y FAQ 2026.'
-resumen: 'La e.firma (antes FIEL) es tu firma electrónica con validez legal ante el SAT. La primera vez se tramita presencial con cita y es gratis; la renovación puede hacerse en línea. Te explicamos cómo.'
+descripcion: 'Obtén tu e.firma del SAT por primera vez con cita o revisa cómo renovarla según su vigencia. Distingue cuándo usar CertiSAT Web, SAT ID o ventanilla.'
+resumen: 'Para sacar tu e.firma por primera vez, agenda una cita gratuita en el SAT. Si ya la tienes, revisa su vigencia y confirma que conservas la llave privada y su contraseña: eso determina si puedes renovarla en línea o necesitas ir a una oficina.'
 categoria: 'SAT e impuestos'
 institucion: 'sat'
 nivel: 'Federal'
 costo: 'Gratis'
 modalidad: 'Presencial (1ª vez) / en línea (renovación)'
-tiempo: 'Mismo día'
+tiempo: 'Depende del canal y de la validación del SAT'
 vigencia: '4 años'
-urlOficial: 'https://www.sat.gob.mx/tramites/16703/obten-tu-certificado-de-e.firma'
+urlOficial: 'https://wwwmat.sat.gob.mx/tramites/16703/obten-tu-certificado-de-e.firma'
 urlOficialTexto: 'Obtén tu e.firma — Portal del SAT'
-actualizado: 2026-06-17
-revisadoPor: 'el equipo editorial de TramitaMex'
+publicado: 2026-06-17
+actualizado: 2026-11-26
 destacado: true
 orden: 9
 relacionados:
@@ -22,8 +22,8 @@ relacionados:
   - constancia-de-situacion-fiscal
   - opinion-de-cumplimiento
 pasos:
-  - titulo: 'Prepara tus archivos con Certifica (opcional)'
-    detalle: 'Descarga el programa Certifica del SAT, elige Requerimiento de generación de e.firma, captura RFC, CURP y correo, y define tu contraseña de la clave privada. Genera tu .key y tu .req y guárdalos en tu USB. Esto agiliza la cita.'
+  - titulo: 'Revisa los requisitos de primera expedición'
+    detalle: 'Consulta la ficha 14/CFF para saber qué identificación y comprobante de domicilio acepta el SAT. Ten un correo y una memoria USB.'
   - titulo: 'Agenda tu cita'
     detalle: 'Saca cita en citas.sat.gob.mx para el servicio e.firma personas físicas.'
   - titulo: 'Acude a la oficina del SAT'
@@ -42,20 +42,22 @@ faq:
   - pregunta: '¿Cuánto dura la vigencia?'
     respuesta: '4 años. Después debes renovarla.'
   - pregunta: '¿Puedo renovarla sin ir al SAT?'
-    respuesta: 'Sí, si está vigente (CertiSAT WEB) o si venció hace menos de un año (SAT ID). Si pasó más de un año o fue revocada, debes acudir presencialmente.'
+    respuesta: 'Si está vigente y conservas la llave privada y su contraseña, puedes usar CertiSAT Web. Si perdió vigencia hasta un año antes de solicitar la renovación y cumples los requisitos, pide autorización en SAT ID y termina el trámite en CertiSAT Web.'
   - pregunta: '¿Qué llevo a la cita?'
-    respuesta: 'Identificación oficial vigente, CURP, comprobante de domicilio, correo electrónico y una memoria USB (de preferencia nueva).'
+    respuesta: 'Para la primera expedición, revisa la ficha 14/CFF. Lleva identificación vigente, comprobante de domicilio admitido por el SAT, un correo al que tengas acceso y una memoria USB. Si tu identificación es una credencial del INE con domicilio visible en México, la ficha permite usarla como comprobante.'
   - pregunta: 'Olvidé la contraseña de mi e.firma, ¿qué hago?'
     respuesta: 'El SAT no guarda esa contraseña. Si la olvidaste y no tienes respaldo, tendrás que generar una e.firma nueva de forma presencial con cita.'
   - pregunta: '¿La e.firma sirve para facturar?'
-    respuesta: 'Sirve para generar tus Certificados de Sello Digital (CSD) y tu e.firma portable, que son los que se usan para facturar y firmar trámites en el portal.'
+    respuesta: 'La e.firma te permite solicitar un Certificado de Sello Digital. No son el mismo archivo: el sello se usa para emitir comprobantes fiscales y la e.firma sirve para otros trámites y firmas digitales.'
 fuentes:
   - titulo: 'Obtén tu certificado de e.firma — Portal del SAT'
-    url: 'https://www.sat.gob.mx/tramites/16703/obten-tu-certificado-de-e.firma'
-  - titulo: 'Cómo obtener tu e.firma — gob.mx/SAT'
-    url: 'https://www.gob.mx/sat/acciones-y-programas/como-obtener-tu-e-firma'
-  - titulo: 'Renueva el certificado de tu e.firma — Portal del SAT'
-    url: 'https://www.sat.gob.mx/tramites/63992/renueva-el-certificado-de-tu-e.firma'
+    url: 'https://wwwmat.sat.gob.mx/tramites/16703/obten-tu-certificado-de-e.firma'
+  - titulo: 'SAT: fichas 14/CFF y 15/CFF del Anexo 2 de la RMF 2026'
+    url: 'https://sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/compiladas/Compilado_Segunda_Modificacion_Anexo2_RMF2026-01102026.pdf'
+  - titulo: 'SAT ID: autorización para renovar una e.firma vencida'
+    url: 'https://satid.sat.gob.mx/'
+  - titulo: 'CertiSAT Web: renovación del certificado'
+    url: 'https://aplicacionesc.mat.sat.gob.mx/certisat/'
   - titulo: 'Portal de Citas del SAT'
     url: 'https://citas.sat.gob.mx/'
 ---
@@ -76,7 +78,7 @@ Es **personal e intransferible**.
 ## Para qué sirve
 
 - Realizar trámites en línea ante el SAT ([declaraciones](/declaracion-anual/), devoluciones, facturación, [buzón tributario](/buzon-tributario/)).
-- Generar tu **e.firma portable** y tus Certificados de Sello Digital (CSD) para [facturar](/facturar-cfdi/).
+- Solicitar Certificados de Sello Digital (CSD) para [facturar](/facturar-cfdi/).
 - Firmar documentos y trámites digitales con validez legal equivalente a tu firma autógrafa.
 - Hacer trámites en otras dependencias de gobierno y con empresas privadas que la aceptan.
 
@@ -84,17 +86,16 @@ Es **personal e intransferible**.
 
 Para personas físicas, **primera vez** (presencial, con cita previa):
 
-- Ser mayor de edad y contar con tu [RFC](/rfc/) (si no lo tienes, puedes obtenerlo en la misma cita).
+- Tener [RFC](/rfc/). Si aún no estás inscrito, revisa primero ese trámite y no des por hecho que la cita de e.firma lo sustituye.
 - Cita registrada en citas.sat.gob.mx para el servicio *e.firma personas físicas*.
 - Memoria USB (de preferencia nueva) para guardar tus archivos.
 - Correo electrónico personal vigente.
-- Acudir personalmente: se registran tus datos biométricos (foto, huellas, iris y firma).
+- Acudir al SAT para acreditar tu identidad. Esta guía cubre la vía ordinaria de una persona adulta; la ficha 14/CFF detalla casos especiales con representación.
 
 ## Documentos necesarios
 
 - **Identificación oficial vigente** (INE, pasaporte o cédula profesional).
-- **CURP** (impresión).
-- **Comprobante de domicilio** (recibo de luz, agua, predial, estado de cuenta, etc.).
+- **Comprobante de domicilio** admitido por el SAT. Según la ficha 14/CFF, puedes usar la credencial vigente del INE si muestra un domicilio en México.
 - **Correo electrónico** personal vigente.
 - **Memoria USB** (de preferencia nueva) para guardar los archivos .cer y .key.
 
@@ -105,7 +106,7 @@ El trámite es **gratuito**, tanto la obtención por primera vez como la renovac
 ## Dónde se hace
 
 - **Primera vez:** **presencial**, en cualquier oficina del SAT con servicio de e.firma para personas físicas, **con cita previa**.
-- **Renovación:** puede hacerse **en línea** cuando tu certificado está vigente (CertiSAT WEB) o venció hace menos de un año (SAT ID); también con e.firma portable.
+- **Renovación:** en **CertiSAT Web** si conservas los archivos y la contraseña. Para una firma vencida hasta un año antes, primero debes obtener autorización de **SAT ID** si tu caso cumple la ficha 15/CFF.
 
 ## Cómo sacar cita
 
@@ -117,13 +118,12 @@ El trámite es **gratuito**, tanto la obtención por primera vez como la renovac
 6. Confirma y guarda tu **acuse de cita**; llévalo el día del trámite.
 
 > [!CONSEJO]
-> Las citas suelen agotarse rápido. Revisa el portal varias veces al día (suelen liberar lugares por la mañana) o intenta en módulos de oficinas cercanas.
+> Si no hay lugar, revisa los horarios de otros módulos que ofrezcan el servicio. No pagues por conseguir una cita.
 
 ## Tiempo de respuesta
 
-- **Primera vez (presencial):** se entrega **el mismo día**, al concluir tu cita.
-- **Renovación con CertiSAT WEB (vigente):** inmediata.
-- **Renovación con SAT ID (vencida hasta un año):** la solicitud se resuelve en un **máximo de 5 días hábiles**; la respuesta llega a tu correo.
+- **En oficina:** si el SAT acepta la solicitud, te entrega el certificado y el comprobante. Si emite un acuse de requerimiento, sigue sus indicaciones; ese acuse no es el certificado.
+- **Autorización por SAT ID:** la ficha 15/CFF indica cinco días contados a partir del día hábil siguiente al envío. El aviso de autorización llega al correo y no sustituye el certificado nuevo.
 
 ## Vigencia y renovación
 
@@ -131,17 +131,21 @@ La e.firma tiene una **vigencia de 4 años**. La forma de renovarla depende de s
 
 | Estado de tu e.firma | Cómo renovarla |
 |---|---|
-| **Vigente** | En línea por CertiSAT WEB o con e.firma portable |
-| **Vencida hace menos de 1 año** | En línea con SAT ID (identificación + video) |
+| **Vigente** | Genera el requerimiento de renovación en Certifica y concluye en CertiSAT Web. |
+| **Vencida hasta 1 año antes de solicitar** | Si eres persona física mexicana mayor de edad y conservas tus archivos y contraseña, solicita la autorización en SAT ID; después concluye en CertiSAT Web. |
 | **Vencida hace más de 1 año o revocada** | Presencial, con cita |
-| **Perdiste tu .key o tu contraseña** | Presencial, con cita (genera una nueva) |
+| **Perdiste tu .key o tu contraseña** | Agenda la atención presencial. La autorización de SAT ID no recupera esos datos. |
+
+Si SAT ID autoriza la renovación, **sigue las indicaciones del correo del SAT**. Genera en Certifica el requerimiento de renovación y concluye en [CertiSAT Web](https://aplicacionesc.mat.sat.gob.mx/certisat/) con los archivos y datos de la firma anterior que solicita el sistema. Guarda el acuse y descarga el certificado nuevo. No compartas la llave privada ni su contraseña por correo.
 
 > [!AVISO]
 > El SAT **no guarda** la contraseña de tu clave privada ni una copia de tu archivo .key. Si los pierdes, no hay forma de recuperarlos en línea: tendrás que generar una e.firma nueva de manera presencial. Respáldalos en un lugar seguro.
 
 ## Problemas comunes
 
-- **e.firma vencida:** menos de un año, renuévala en línea con SAT ID; más de un año, presencial con cita.
+Si perdiste el control de la llave privada o sospechas un uso no autorizado, revisa cómo [revocar el certificado de e.firma](https://wwwmatnp.sat.gob.mx/tramites/16659/revoca-tu-certificado-de-e.firma). Revocar y renovar son trámites distintos.
+
+- **SAT ID ya aprobó, pero sigues usando el certificado vencido:** concluye la renovación en CertiSAT Web y descarga el certificado nuevo.
 - **e.firma revocada:** no se renueva en línea; trámite presencial.
 - **Contraseña olvidada:** el SAT no la almacena; si la olvidaste, debes generar una e.firma nueva presencialmente.
 - **Pérdida del archivo .key:** sin la clave privada no puedes usarla ni renovarla; requiere trámite presencial.

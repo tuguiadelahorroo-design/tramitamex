@@ -1,151 +1,112 @@
 ---
 titulo: CURP
-tituloLargo: 'CURP: cómo consultar, descargar e imprimir tu Clave Única en línea'
+tituloLargo: 'CURP: cómo consultarla, descargarla e imprimirla gratis'
 tituloSeo: 'CURP: consulta, descarga e impresión gratis'
-descripcion: 'Consulta, descarga e imprime tu CURP gratis en el portal oficial. Requisitos, paso a paso, correcciones y preguntas frecuentes 2026.'
-resumen: 'La CURP es tu clave única de 18 caracteres que te identifica en México. Aquí te explicamos cómo consultarla, descargarla e imprimirla gratis en el portal oficial, y qué hacer si tiene errores.'
+descripcion: 'Consulta y descarga tu CURP gratis en gob.mx con tu clave o tus datos. Revisa si está certificada y qué hacer si no aparece o tiene errores.'
+resumen: 'Puedes consultar y descargar gratis la constancia de tu CURP en gob.mx, sin cuenta Llave MX ni cita. Si te piden la CURP certificada, revisa la leyenda en el PDF: la certificación no es lo mismo que el registro biométrico.'
 categoria: 'Identidad y documentos'
 institucion: 'renapo'
 nivel: 'Federal'
-costo: 'Gratis'
+costo: 'Gratis (consulta y descarga)'
 modalidad: 'En línea'
-tiempo: 'Inmediato'
-vigencia: 'No caduca'
+tiempo: 'Inmediato si se localiza el registro'
+vigencia: 'La clave no se renueva por fecha'
 urlOficial: 'https://www.gob.mx/curp/'
-urlOficialTexto: 'Portal oficial CURP — gob.mx'
-actualizado: 2026-06-17
-revisadoPor: 'el equipo editorial de TramitaMex'
+urlOficialTexto: 'Consulta oficial de CURP en gob.mx'
+publicado: 2026-06-17
+actualizado: 2026-11-26
 destacado: true
 orden: 1
 relacionados:
   - acta-de-nacimiento
-  - rfc
-  - pasaporte
+  - correccion-de-actas
+  - llave-mx
 pasos:
-  - titulo: 'Entra al portal oficial'
-    detalle: 'Abre gob.mx/curp, el único sitio gratuito y válido para generar, consultar y descargar tu CURP. Desconfía de páginas que imiten el portal o pidan un pago.'
+  - titulo: 'Entra a la consulta oficial'
+    detalle: 'Abre gob.mx/curp. No necesitas crear una cuenta ni pagar para usar la consulta.'
   - titulo: 'Elige cómo buscar'
-    detalle: 'Selecciona buscar por tu clave CURP (si ya la conoces) o por tus datos personales.'
-  - titulo: 'Captura tus datos'
-    detalle: 'Si buscas por datos, escribe nombre(s), apellidos, sexo, fecha de nacimiento y entidad federativa de nacimiento, tal como aparecen en tu acta de nacimiento.'
-  - titulo: 'Valida el código de verificación'
-    detalle: 'Ingresa el captcha que muestra la página y haz clic en el botón Buscar.'
-  - titulo: 'Revisa que tus datos sean correctos'
-    detalle: 'Confirma que el nombre, la fecha y la entidad coincidan con tu acta antes de descargar. Si algo está mal, no descargues: primero corrige el dato.'
-  - titulo: 'Descarga e imprime tu CURP'
-    detalle: 'Descarga el PDF y guárdalo o imprímelo. El documento ya incluye el código QR y el sello oficial de RENAPO, sin costo alguno.'
+    detalle: 'Escribe tu CURP de 18 caracteres sin espacios o busca por nombre, apellidos, fecha, sexo y entidad de nacimiento.'
+  - titulo: 'Comprueba los datos'
+    detalle: 'Revisa que tu nombre, fecha y lugar de nacimiento correspondan con tu documento de identidad antes de usar la constancia.'
+  - titulo: 'Descarga y guarda la constancia'
+    detalle: 'Guarda el PDF. Imprímelo solo si te lo pide la institución que realiza el trámite.'
+  - titulo: 'Revisa la leyenda si te piden una CURP certificada'
+    detalle: 'Si tu CURP está vinculada con tu acta de nacimiento mexicana, la constancia muestra que fue verificada con el Registro Civil.'
 faq:
-  - pregunta: '¿Cuánto cuesta sacar la CURP?'
-    respuesta: 'Es totalmente gratis en el portal oficial gob.mx/curp. También es gratis la versión biométrica. Si alguien te cobra, no es un canal oficial.'
-  - pregunta: '¿Necesito cita para descargar mi CURP?'
-    respuesta: 'No. La CURP tradicional se descarga en línea sin cita. Solo la CURP biométrica (presencial) requiere cita previa.'
-  - pregunta: '¿La CURP se vence o hay que renovarla?'
-    respuesta: 'No caduca. Solo se reimprime o se actualiza si cambian datos de tu acta o si una institución pide una versión reciente.'
-  - pregunta: '¿Qué es la CURP biométrica y es obligatoria?'
-    respuesta: 'Es una versión que incorpora fotografía, huellas e iris. Su implementación inició en 2025-2026 y se ha planteado como obligatoria para diversos trámites a lo largo de 2026.'
-  - pregunta: 'Mi CURP tiene un error, ¿cómo lo corrijo?'
-    respuesta: 'Acude al Registro Civil o a un módulo de RENAPO con tu acta de nacimiento para solicitar la corrección.'
-  - pregunta: '¿La CURP descargada en línea es oficial y válida?'
-    respuesta: 'Sí. El PDF del portal oficial incluye código QR y sello de validación de RENAPO, válido para trámites.'
-  - pregunta: '¿Puedo descargar la CURP de otra persona?'
-    respuesta: 'Sí, si conoces sus datos exactos (nombre, fecha y entidad de nacimiento) o su clave CURP, ya que la consulta es pública y gratuita.'
-  - pregunta: '¿Dónde tramito la CURP biométrica?'
-    respuesta: 'En módulos de RENAPO, Registro Civil o de la Plataforma Única de Identidad, con cita previa en citas.renapo.gob.mx.'
+  - pregunta: '¿Necesito Llave MX para descargar mi CURP?'
+    respuesta: 'No. La consulta oficial funciona con tu CURP o tus datos personales. Llave MX se utiliza en otros trámites, como pedir una copia certificada de un acta en Mi Registro Civil.'
+  - pregunta: '¿Puedo buscar mi CURP si no conozco la clave?'
+    respuesta: 'Sí. Usa tu nombre, apellidos, fecha de nacimiento, sexo y entidad de nacimiento. Si naciste fuera de México, elige Extranjero cuando corresponda.'
+  - pregunta: '¿Cuánto cuesta consultar o descargar la constancia?'
+    respuesta: 'La consulta y la descarga son gratuitas en gob.mx/curp. No necesitas recurrir a un gestor.'
+  - pregunta: '¿La CURP certificada es la CURP biométrica?'
+    respuesta: 'No. La certificación indica que la CURP se verificó con el documento de identidad correspondiente. El registro biométrico es un proceso distinto que incorpora datos como huellas y fotografía.'
+  - pregunta: '¿Qué hago si mi acta está correcta pero mi CURP tiene un error?'
+    respuesta: 'Pide la corrección en un módulo CURP con tu identificación y el documento que acredita tus datos. Si el error está en el acta, consulta primero al Registro Civil.'
+  - pregunta: '¿Tengo que renovar mi CURP cada año?'
+    respuesta: 'No. Si una institución necesita una constancia reciente, vuelve a descargarla. Eso no es una renovación de la clave.'
 fuentes:
-  - titulo: 'CURP — Portal oficial del Gobierno de México'
+  - titulo: 'Portal oficial de consulta de CURP'
     url: 'https://www.gob.mx/curp/'
-  - titulo: 'Citas RENAPO — Registro Biométrico'
-    url: 'https://citas.renapo.gob.mx/citas/'
-  - titulo: 'Valida tu CURP con RENAPO — SAT'
-    url: 'https://www.sat.gob.mx/consultas/16704/valida-tu-curp'
-  - titulo: 'Secretaría de Gobernación (SEGOB)'
-    url: 'https://www.gob.mx/segob'
+  - titulo: 'RENAPO: datos para consultar e imprimir la CURP'
+    url: 'https://www.gob.mx/public/tramites/detalleTramite.xhtml?homoclave=SGOB-05-002'
+  - titulo: 'DOF: acuerdo de simplificación de RENAPO, nueva homoclave de consulta e impresión'
+    url: 'https://sidof.segob.gob.mx/notas/docFuente/5804597'
+  - titulo: 'RENAPO: cómo verificar si tu CURP está certificada'
+    url: 'https://www.gob.mx/segob/renapo/documentos/banner-curp-certificada'
+  - titulo: 'RENAPO: obtención, modificación o corrección de la CURP'
+    url: 'https://www.gob.mx/cms/uploads/attachment/file/770486/12._Obtencio_n_y_modificacio_n_o_correccio_n_de_la_CURP.pdf'
+  - titulo: 'Mi Registro Civil: solicitud de certificación en línea'
+    url: 'https://www.miregistrocivil.gob.mx/public/actas/commons/RequisitosTramites.xhtml?idTramite=11'
+  - titulo: 'Secretaría de Gobernación: información sobre la CURP biométrica'
+    url: 'https://www.gob.mx/segob/prensa/curp-biometrica-derecho-y-herramienta-de-justicia-social?idiom=es-MX'
 ---
 
-## Qué es la CURP
+## Qué datos necesitas para consultar tu CURP
 
-La **CURP** (Clave Única de Registro de Población) es un código alfanumérico único de **18 caracteres** que identifica de forma individual a cada persona residente en México y a los mexicanos que viven en el extranjero. La asigna y administra el Registro Nacional de Población (RENAPO), dependiente de la Secretaría de Gobernación (SEGOB).
+<span id="qué-es-la-curp"></span><span id="para-qué-sirve"></span>
 
-La clave se construye a partir de los datos de tu [acta de nacimiento](/acta-de-nacimiento/): iniciales y primera vocal interna de tus apellidos y nombre, tu fecha de nacimiento, tu sexo y la entidad donde naciste, más dos caracteres que la hacen única e irrepetible.
+La **Clave Única de Registro de Población (CURP)** tiene 18 caracteres y la administra RENAPO. La constancia que descargas contiene tu clave y tus datos de identidad. Te la pueden pedir en trámites escolares, laborales o para solicitar el [pasaporte](/pasaporte/).
 
-> [!DATO]
-> Desde 2026 existe además la **CURP biométrica certificada**, que incorpora fotografía, huellas dactilares e iris. Tu clave de 18 caracteres es la misma; lo que cambia es que el documento queda vinculado a tus datos biométricos.
+<span id="requisitos"></span><span id="documentos-necesarios"></span><span id="dónde-se-hace"></span>
 
-## Para qué sirve
+- **Si conoces tu CURP:** escríbela sin espacios en la [consulta oficial](https://www.gob.mx/curp/).
+- **Si no conoces la clave:** busca con tus nombres, apellidos, fecha de nacimiento, sexo y entidad de nacimiento. Captura los datos como aparecen en tu documento de identidad. Si naciste en otro país, selecciona **Extranjero**.
 
-La CURP es uno de los datos que más se piden en México. La necesitas para:
+<span id="costo"></span><span id="cómo-sacar-cita"></span><span id="tiempo-de-respuesta"></span>
 
-- Realizar trámites ante dependencias de gobierno (federales, estatales y municipales).
-- Inscripción y trámites escolares en todos los niveles educativos.
-- Trámites laborales, alta ante el IMSS o el ISSSTE y registro ante el SAT (tu [RFC](/rfc/) se genera a partir de ella).
-- Apertura de cuentas bancarias y trámites financieros.
-- Obtención de [pasaporte](/pasaporte/), INE, licencia de conducir y otros documentos oficiales.
-- Acceso a programas sociales y servicios de salud.
+La consulta es gratuita y no requiere Llave MX, documentos físicos ni cita. Si el portal localiza tu clave, puedes descargar la constancia en ese momento. No genera otra clave. El [acuerdo de simplificación de RENAPO](https://sidof.segob.gob.mx/notas/docFuente/5804597) identifica la consulta e impresión como **SEGOB-2026-05-002**. Algunas fichas todavía muestran el código anterior **SGOB-05-002**: ambos se refieren a la consulta e impresión, no a un alta nueva.
 
-- Vincular tu [línea celular de prepago](/registro-linea-celular/), que en 2026 es obligatorio para no perder el servicio.
-## CURP tradicional vs. CURP biométrica
+<span id="vigencia"></span>
 
-Conviene saber cuál necesitas antes de empezar, porque el trámite es muy distinto:
+Si una oficina te pide una constancia reciente, vuelve a descargarla. No necesitas renovar la clave para hacerlo.
 
-| | CURP tradicional | CURP biométrica |
-|---|---|---|
-| **Cómo se obtiene** | 100% en línea | Presencial, con cita |
-| **Costo** | Gratis | Gratis |
-| **Tiempo** | Inmediato | 15–30 min en módulo |
-| **Datos que incluye** | Clave de 18 caracteres | Clave + foto, huellas e iris |
-| **Requiere cita** | No | Sí |
+## Cómo saber si tu CURP está certificada
 
-La versión tradicional es suficiente para la gran mayoría de los trámites. La biométrica se está implementando de forma gradual y se ha planteado como obligatoria para ciertos trámites durante 2026.
+Abre el PDF y busca la leyenda **«CURP certificada: Verificada con el Registro Civil»** si tu clave se expidió a partir de un acta de nacimiento mexicana. La leyenda indica que RENAPO vinculó y verificó los datos con el registro correspondiente. Si tu CURP se asignó con un documento migratorio o una carta de naturalización, la leyenda puede referirse a otra autoridad.
 
-## Requisitos
+### Si no aparece la leyenda
 
-- Estar inscrito en el Registro Nacional de Población. Toda persona con acta de nacimiento mexicana **ya tiene una CURP asignada**.
-- Para consultar o descargar en línea: conocer tus datos personales exactos (nombre completo, fecha de nacimiento, sexo y entidad de nacimiento) **o** tu clave CURP.
-- Para la CURP biométrica (presencial): cita previa y los documentos en original que se listan abajo.
+1. Comprueba si tu [acta de nacimiento](/acta-de-nacimiento/) aparece en Mi Registro Civil y si sus datos son correctos.
+2. Si el acta existe en papel pero no está en línea, pregunta al Registro Civil por la captura. Si el acta tiene un error, consulta la [corrección de actas](/correccion-de-actas/).
+3. Si el acta ya está disponible y los datos coinciden, pero falta la leyenda, pide orientación en un módulo CURP o revisa la [ficha de certificación en línea](https://www.miregistrocivil.gob.mx/public/actas/commons/RequisitosTramites.xhtml?idTramite=11). Esta última solicita Llave MX, un acta de nacimiento reciente y una identificación vigente. Consulta si se ofrece en tu entidad y el importe que indica la plataforma: es un trámite distinto de la descarga gratuita.
 
-## Documentos necesarios
+## Qué hacer si tu CURP no aparece o tiene errores
 
-Para la consulta o descarga en línea de la CURP tradicional **no se requiere ningún documento físico**, solo tus datos personales.
+<span id="problemas-comunes-y-cómo-resolverlos"></span>
 
-Para tramitar la **CURP biométrica** (presencial) se requiere, en original:
+- **No encuentras la clave:** revisa cómo capturaste tus datos e intenta la otra opción de búsqueda. Si el resultado sigue vacío, consulta a RENAPO para determinar si falta asignar la clave o revisar el registro.
+- **El acta está bien, pero la CURP no coincide, o tienes dos claves:** pide la revisión en un módulo CURP. Para personas mexicanas, RENAPO indica presentar el documento que acredita la identidad y una identificación oficial vigente, en original y copia. Consulta el [directorio y la orientación de RENAPO](https://www.gob.mx/segob/renapo/acciones-y-programas/clave-unica-de-registro-de-poblacion-curp-142226) antes de acudir. Para residentes extranjeros, RENAPO dirige la atención al INM.
+- **El dato incorrecto ya está en el acta original:** consulta primero cómo corregir el acta en el Registro Civil. Después verifica si los datos de la CURP ya coinciden.
 
-- Acta de nacimiento certificada, legible y actualizada.
-- Identificación oficial vigente (INE, pasaporte o cédula profesional).
-- CURP tradicional impresa, ya validada ante RENAPO.
-- Comprobante de domicilio con antigüedad máxima de 3 meses.
-- Correo electrónico activo.
+## Qué cambia con la CURP biométrica
 
-## Costo
+<span id="curp-tradicional-vs-curp-biométrica"></span>
 
-La CURP es **gratis**. Consultarla, descargarla e imprimirla en el portal oficial no tiene ningún costo, y el PDF que descargas ya incluye el sello y el código QR de validación oficial. La **CURP biométrica** también es completamente gratuita.
+La leyenda de certificación no indica que hayas registrado huellas o fotografía. Descargar el PDF tampoco registra esos datos. Si necesitas información sobre captura biométrica, confirma los requisitos y la atención con RENAPO o el Registro Civil de tu entidad antes de acudir: no todos los módulos operan con el mismo sistema de citas.
 
-> [!IMPORTANTE]
-> Ninguna oficina o dependencia autorizada puede cobrar por emitir tu CURP. Si un sitio web o un gestor te pide un pago, **no es un canal oficial**: el único portal gratuito y válido es gob.mx/curp.
+**Protege tu constancia.** No publiques el PDF completo ni tus datos de búsqueda; compártelos solo con la institución que los solicita para un trámite concreto.
 
-## Dónde se hace
+## Otras gestiones relacionadas
 
-- **En línea (CURP tradicional, gratis):** el portal oficial es el único medio válido para generar, consultar y descargar la CURP en PDF.
-- **Presencial (CURP biométrica):** módulos del RENAPO, oficinas del Registro Civil y módulos de la Plataforma Única de Identidad habilitados en todo el país (requiere cita previa).
-
-## Cómo sacar cita
-
-- **Para la CURP tradicional:** no se necesita cita; el trámite es 100% en línea y gratuito.
-- **Para la CURP biométrica:** sí requiere cita previa, que se agenda exclusivamente en el portal oficial de citas de RENAPO. El trámite presencial dura aproximadamente de 15 a 30 minutos.
-
-## Tiempo de respuesta
-
-La consulta y descarga en línea es **inmediata** (cuestión de segundos). Si solicitaste una corrección o actualización de datos ante RENAPO, los cambios suelen reflejarse entre unas horas y de 3 a 5 días hábiles. El trámite presencial de la CURP biométrica toma alrededor de 15 a 30 minutos.
-
-## Vigencia
-
-La CURP **no caduca**: la clave de 18 caracteres acompaña a la persona toda su vida y no se renueva. El documento impreso puede requerir reimpresión cuando una institución pida una versión con fecha reciente. La CURP solo se modifica si cambian datos del registro civil (corrección de acta, cambio de nombre, etc.).
-
-## Problemas comunes y cómo resolverlos
-
-- **CURP con errores (nombre, fecha o entidad mal escritos):** acude a una oficina del Registro Civil o a un módulo de RENAPO para solicitar la corrección; generalmente requiere presentar el acta de nacimiento que respalda el dato correcto.
-- **Los datos no coinciden con el acta de nacimiento:** la fuente de verdad es el acta; primero corrige el acta en el Registro Civil y luego solicita que RENAPO refleje el cambio.
-- **"CURP no encontrada" o duplicada:** verifica que capturas exactamente los datos como aparecen en el acta; si persiste, repórtalo en el Registro Civil o RENAPO.
-- **CURP que aparece como no certificada:** acude al Registro Civil para que validen y certifiquen tu registro.
-
-> [!CONSEJO]
-> Antes de iniciar cualquier corrección, ten a la mano tu [acta de nacimiento](/acta-de-nacimiento/) actualizada. Es el documento que respalda todos tus datos y casi siempre te la pedirán.
+- [Cómo consultar tu Número de Seguridad Social con tu CURP](/nss/).
