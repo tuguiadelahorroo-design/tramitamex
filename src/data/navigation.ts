@@ -95,6 +95,8 @@ export const CATEGORIAS: TramiteCategoria[] = [
       { nombre: 'Cita médica IMSS', slug: 'cita-medica-imss', live: true },
       { nombre: 'Pensión IMSS', slug: 'pension-imss', live: true },
       { nombre: 'Incapacidad (IMSS)', slug: 'incapacidad-imss', live: true },
+      { nombre: 'Consulta de incapacidades del IMSS', slug: 'consultar-incapacidades-imss', live: true },
+      { nombre: 'Registro de CLABE para incapacidad IMSS', slug: 'registrar-cuenta-bancaria-incapacidad-imss', live: true },
       { nombre: 'Alta patronal (IMSS)', slug: 'alta-patronal-imss', live: true },
       { nombre: 'ISSSTE', slug: 'issste', live: true },
       { nombre: 'Aborto legal (ILE)', slug: 'aborto-legal', live: true },
