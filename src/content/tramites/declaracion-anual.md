@@ -88,19 +88,18 @@ La **declaración anual** reporta tus ingresos, retenciones y deducciones del ej
 
 Para salarios, consulta el [artículo 98 de la Ley del ISR](https://wwwmatnp.sat.gob.mx/articulo/13437/articulo-98). Si tuviste otros ingresos, no decidas usando solo el límite salarial:
 
-| Tu situación en el ejercicio | Qué revisar |
-|---|---|
-| Solo salarios de un patrón y hasta $400,000 | Puede no haber obligación. Revisa si tu caso cumple la facilidad o si tienes otro motivo para declarar. |
-| Más de $400,000 por salarios o dos empleadores simultáneos | Son supuestos de obligación del artículo 98. Tener dos empleos sucesivos no es lo mismo que tenerlos al mismo tiempo. |
-| Dejaste de trabajar antes del 31 de diciembre | Revisa la excepción del [artículo 182 del Reglamento](https://wwwmat.sat.gob.mx/articulo/96718/articulo-182), prevista para ciertos casos de salarios en México sin empleadores simultáneos y dentro del límite. |
-| Honorarios, arrendamiento, actividad empresarial o plataformas | Identifica tu régimen y si los pagos son provisionales o definitivos. El tratamiento no es igual para todos. |
-| RESICO de personas físicas | La [guía del SAT para 2025](https://www.sat.gob.mx/minisitio/DeclaracionAnual/Personas/quienes_deben_presentarla.html) explica cuándo pueden quedar relevados por los ingresos de ese régimen. Revisa aparte otros ingresos y el ejercicio correspondiente. |
+- **Solo salarios de un patrón y hasta $400,000:** puede no haber obligación. Revisa si tu caso cumple la facilidad o si tienes otro motivo para declarar.
+- **Más de $400,000 por salarios o dos empleadores simultáneos:** son supuestos de obligación del artículo 98. Tener dos empleos sucesivos no es lo mismo que tenerlos al mismo tiempo.
+- **Dejaste de trabajar antes del 31 de diciembre:** revisa la excepción del [artículo 182 del Reglamento](https://wwwmat.sat.gob.mx/articulo/96718/articulo-182), prevista para ciertos casos de salarios en México sin empleadores simultáneos y dentro del límite.
+- **Honorarios, arrendamiento, actividad empresarial o plataformas:** identifica tu régimen y si los pagos son provisionales o definitivos. El tratamiento no es igual para todos.
+- **RESICO de personas físicas:** la [guía del SAT para 2025](https://www.sat.gob.mx/minisitio/DeclaracionAnual/Personas/quienes_deben_presentarla.html) explica cuándo pueden quedar relevados por los ingresos de ese régimen. Revisa aparte otros ingresos y el ejercicio correspondiente.
 
 ## Requisitos
 
 - **RFC** vigente.
 - **[Contraseña](/contrasena-sat/)** o **[e.firma](/firma-electronica/)**, según la operación y las reglas del ejercicio.
 - Tus **[CFDI](/facturar-cfdi/)** de ingresos y de deducciones personales.
+- Si recibiste sueldos o salarios, consulta qué reportó tu patrón y [descarga tus CFDI de nómina en el SAT](/cfdi-nomina/).
 - **CLABE** interbancaria a tu nombre (para el saldo a favor).
 
 ## Documentos necesarios
