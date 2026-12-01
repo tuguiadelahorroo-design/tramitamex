@@ -54,6 +54,8 @@ Cuando expliques la falla, di si no hay suministro en toda la vivienda o si se i
 
 Cuando te entreguen el folio, anótalo junto con la hora del reporte. Si necesitas consultar el estado, llama al 071 con ese dato. Los tiempos dependen de la zona y de si la interrupción afecta a un servicio o a un sector; un folio confirma el reporte, no una hora exacta de restablecimiento.
 
+Si un aparato quedó dañado, conserva ese folio y consulta cómo [presentar una reclamación por daños ante CFE](/reclamar-danos-aparatos-cfe/). El reporte de la falla no sustituye la reclamación; no esperes a que se cierre para preguntar cómo presentarla.
+
 ## Si solo tu casa está sin luz
 
 Consulta si hay una suspensión o un recibo vencido antes de asumir que es una falla de la red. La ficha de CFE para reportes de suministro pide un contrato vigente y que el servicio esté al corriente. Si el problema está en la instalación interna, busca a un electricista calificado. No abras el medidor ni manipules instalaciones energizadas para intentar resolverlo.

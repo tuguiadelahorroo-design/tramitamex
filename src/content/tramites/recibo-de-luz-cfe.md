@@ -94,22 +94,20 @@ También se puede pagar en los Centros de Atención a Clientes de la CFE; su por
 
 En mayo de 2026 la CFE publicó una guía para entenderlo. Estas son sus partes:
 
-| Sección | Qué te dice |
-|---|---|
-| Datos del servicio | Número de servicio, nombre del titular y domicilio |
-| Periodo de consumo | Las fechas que te están cobrando |
-| Lectura anterior y actual | Lo que marcaba tu medidor al inicio y al final |
-| Consumo total | La diferencia entre lecturas, en kilowatts-hora (kWh) |
-| Tarifa | El tipo de servicio: doméstico, comercial u otro |
-| Importe a pagar | El total y la **fecha límite de pago** |
+- **Datos del servicio:** número de servicio, nombre del titular y domicilio.
+- **Periodo de consumo:** las fechas que te están cobrando.
+- **Lectura anterior y actual:** lo que marcaba el medidor al inicio y al final.
+- **Consumo total:** la diferencia entre lecturas, en kilowatts-hora (kWh).
+- **Tarifa:** el tipo de servicio, como doméstico o comercial.
+- **Importe a pagar:** el total y la fecha límite de pago.
 
 Hay además una gráfica de colores que resume tu nivel de consumo. En **verde**, consumes poco y recibes más apoyo en el costo. En amarillo, tu consumo es moderado. En **rojo**, es alto: el apoyo baja y el importe sube.
 
 ## Lo que conviene revisar
 
-Compara tu consumo con el de periodos anteriores. Un salto grande sin explicación (no compraste aparatos, no hizo más calor) merece una llamada al 071 para pedir que revisen el medidor.
+Compara los kWh con los de periodos anteriores. Si aumentaron y no encuentras una explicación, consulta cómo [pedir una revisión del medidor a CFE](/revision-medidor-cfe/) y qué datos tener a mano.
 
-Fíjate también en la fecha límite. Pagar tarde puede terminar en la suspensión del servicio y en un cargo por reconexión.
+Fíjate también en la fecha límite. Si CFE suspendió el servicio por adeudo, revisa [cómo pedir la reconexión después de pagar](/reconexion-de-luz-cfe/).
 
 Si tu reclamación no se resuelve con la CFE, puedes presentar una **[queja ante la Profeco](/queja-profeco/)**, que también atiende casos de servicios.
 

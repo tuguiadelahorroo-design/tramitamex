@@ -313,7 +313,7 @@ export const INSTITUCIONES: Institucion[] = [
     descripcion:
       'Suministra la energía eléctrica en el país. En su portal y en su app se consulta y se paga el recibo de luz.',
     sitioOficial: 'https://www.cfe.mx/',
-    tramites: ['recibo-de-luz-cfe', 'contrato-de-luz-cfe', 'reportar-falla-de-luz-cfe', 'cambio-titular-cfe'],
+    tramites: ['recibo-de-luz-cfe', 'contrato-de-luz-cfe', 'reportar-falla-de-luz-cfe', 'cambio-titular-cfe', 'reconexion-de-luz-cfe', 'revision-medidor-cfe', 'reclamar-danos-aparatos-cfe'],
   },
   {
     slug: 'banjercito',

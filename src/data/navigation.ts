@@ -195,6 +195,9 @@ export const CATEGORIAS: TramiteCategoria[] = [
       { nombre: 'Contrato de luz CFE', slug: 'contrato-de-luz-cfe', live: true },
       { nombre: 'Reportar falla de luz a CFE', slug: 'reportar-falla-de-luz-cfe', live: true },
       { nombre: 'Cambio de titular CFE', slug: 'cambio-titular-cfe', live: true },
+      { nombre: 'Reconexión de luz CFE', slug: 'reconexion-de-luz-cfe', live: true },
+      { nombre: 'Revisión del medidor CFE', slug: 'revision-medidor-cfe', live: true },
+      { nombre: 'Reclamar daños a aparatos ante CFE', slug: 'reclamar-danos-aparatos-cfe', live: true },
     ],
   },
 ];
