@@ -116,11 +116,9 @@ El trámite es **gratis**, ya sea en línea, en la app IMSS Digital o de forma p
 
 Los requisitos cambian según el canal que elijas:
 
-| Canal | Qué necesitas | Disponibilidad |
-|---|---|---|
-| Portal de Servicios Digitales | CURP y correo electrónico | 24/7, resultado inmediato |
-| App IMSS Digital | CURP y correo electrónico | 24/7, resultado inmediato |
-| Presencial (Afiliación y Cobranza) | Acta de nacimiento, identificación oficial y CURP impresa (originales) | Lunes a viernes de 8:00 a 15:30 |
+- **Portal de Servicios Digitales:** CURP y correo electrónico. Disponible las 24 horas, con resultado inmediato.
+- **App IMSS Digital:** CURP y correo electrónico. Disponible las 24 horas, con resultado inmediato.
+- **Afiliación y Cobranza:** lleva acta de nacimiento, identificación oficial y CURP impresa (originales). La atención es de lunes a viernes, de 8:00 a 15:30.
 
 ## Cómo sacar cita
 
@@ -138,6 +136,6 @@ Si la validación en línea termina correctamente, puedes guardar el documento q
 
 - **Datos que no coinciden con la CURP:** si tu CURP tiene errores o no está actualizada en RENAPO, el sistema no podrá validarla; primero corrige tu CURP y vuelve a intentar.
 - **No aparece o no genera el NSS en línea:** suele deberse a inconsistencias en tus datos o a que ya existe un registro; acude presencialmente a Afiliación y Cobranza con tu acta, identificación y CURP.
-- **NSS duplicado o registro con datos de otra persona:** consulta la [regularización de datos del asegurado](https://www.imss.gob.mx/tramites/imss02012). Ten a la mano un documento del IMSS, de una institución pública o de tu empleador donde aparezca el número. Indica si encontraste dos números para que el IMSS determine cuál corresponde.
+- **NSS duplicado o registro con datos de otra persona:** consulta la [regularización de datos del asegurado](/correccion-datos-asegurado-imss/). Ten a la mano un documento del IMSS, de una institución pública o de tu empleador donde aparezca el número. Indica si encontraste dos números para que el IMSS determine cuál corresponde.
 - **No recuerdas tu NSS:** consúltalo en línea con tu CURP y correo; no se genera uno nuevo, solo se localiza el que ya tienes.
 - **El portal no acepta el correo:** verifica que esté bien escrito y que tengas acceso. Si indica que está ligado a otro registro y no consigues continuar, consulta al IMSS.

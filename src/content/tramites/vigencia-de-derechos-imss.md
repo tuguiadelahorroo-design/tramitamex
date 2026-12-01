@@ -116,6 +116,7 @@ La constancia es válida **el día en que se emite**, según el IMSS. Si te la p
 ## Problemas comunes
 
 - **Aparece "sin vigencia" aunque trabajas:** solicita a tu empleador el comprobante del alta y verifica fecha, CURP y NSS. Si ya se aceptó el movimiento pero no aparece, pide al IMSS que lo revise.
+- **Te piden acreditar que no tienes servicio médico del IMSS:** la [constancia de no derechohabiencia](/constancia-no-derechohabiencia-imss/) es un documento distinto. Solo se genera si no tienes derechos vigentes y vale el día de emisión.
 - **Datos que no coinciden / NSS confundido:** el sistema da error si tu CURP o NSS no empatan; captura los datos exactos.
 - **No llega el correo de confirmación:** revisa spam y confirma que escribiste bien la dirección.
 - **Tu UMF no es la correcta:** si no corresponde a tu domicilio actual, actualiza tu Unidad de Medicina Familiar.

@@ -80,11 +80,9 @@ El **reporte (o constancia) de semanas cotizadas** es un documento informativo d
 
 Como referencia, esto es lo que se pide según tu objetivo:
 
-| Objetivo | Mínimo requerido | Detalle |
-| --- | --- | --- |
-| Pensión por vejez o cesantía | Consulta el [mínimo del IMSS](https://www.imss.gob.mx/tramites/imss01002) | Depende del régimen y, en Ley 97, del año de solicitud |
-| [Modalidad 40](/modalidad-40-imss/) | 52 semanas en los cinco años anteriores a la baja | El plazo de solicitud y el salario aplicable son requisitos aparte |
-| [Retiro parcial por desempleo](/retiro-afore-desempleo/) | Depende de la modalidad | Revisa el efecto del retiro sobre tus semanas reconocidas |
+- **Pensión por vejez o cesantía:** consulta el [mínimo de semanas del IMSS](https://www.imss.gob.mx/tramites/imss01002). Depende del régimen y, en Ley 97, del año de solicitud.
+- **[Modalidad 40](/modalidad-40-imss/):** 52 semanas en los cinco años anteriores a la baja. El plazo de solicitud y el salario aplicable son requisitos aparte.
+- **[Retiro parcial por desempleo](/retiro-afore-desempleo/):** el mínimo depende de la modalidad. Revisa el efecto del retiro sobre tus semanas reconocidas.
 
 ## Requisitos
 
@@ -124,10 +122,10 @@ La constancia refleja las semanas reconocidas a la fecha de emisión. Si has cot
 
 ## Problemas comunes
 
-- **Datos que no coinciden:** coteja CURP y [NSS](/nss/). Si aparecen dos números, pide la [regularización de datos del asegurado](https://www.imss.gob.mx/tramites/imss02012); no elijas un número por tu cuenta.
+- **Datos que no coinciden:** coteja CURP y [NSS](/nss/). Si aparecen dos números, pide la [regularización de datos del asegurado](/correccion-datos-asegurado-imss/); no elijas un número por tu cuenta.
 - **No llega el correo:** revisa spam y verifica que escribiste bien tu correo; a veces hay intermitencias por alta demanda.
 - **Semanas que faltan:** localiza en el PDF el patrón y las fechas que no aparecen. El reporte no confirma por sí solo por qué falta un periodo.
 - **Reporte con menos semanas de las esperadas:** bajas, ausencias o incapacidades pueden reducir el total; revisa el detalle por patrón.
 
 > [!CONSEJO]
-> Si el historial no coincide con tus comprobantes, pide una [aclaración de semanas cotizadas](https://www.imss.gob.mx/tramites/imss02025c). Lleva los avisos afiliatorios si los tienes; el IMSS los señala como opcionales.
+> Si el historial no coincide con tus comprobantes, pide una [aclaración de semanas cotizadas](/aclaracion-semanas-cotizadas-imss/). Lleva los avisos afiliatorios si los tienes; el IMSS los señala como opcionales.
