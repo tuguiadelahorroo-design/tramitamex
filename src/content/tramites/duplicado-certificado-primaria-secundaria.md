@@ -44,13 +44,15 @@ El **duplicado del certificado de primaria o secundaria** se solicita en la escu
 
 ## Qué documento puedes recuperar
 
-Si solo necesitas conocer tus calificaciones, empieza por la [consulta oficial de alumnado del SIGED](https://siged.sep.gob.mx/SIGED/alumnos.html). La consulta no reemplaza el duplicado.
+Si conservas el certificado y quieres comprobarlo, [consulta su folio en SIGED](/validar-certificado-estudios-sep/). Para revisar el ciclo escolar o las notas, usa la [consulta de calificaciones con CURP](/consultar-calificaciones-sep-siged/). Ninguna de las dos consultas expide un duplicado.
 
 El duplicado acredita que **terminaste la primaria o la secundaria**. Si lo que te piden son las calificaciones de un grado o dejaste la escuela antes de terminar el nivel, aclara eso con Control Escolar: la ficha de duplicado se refiere al certificado de terminación. Si te lo pidió un empleador o una escuela, confirma también si necesita el de primaria, el de secundaria o ambos. Así evitas buscar un documento que no te solicitaron.
 
 ## Qué llevar si ya no tienes el original
 
 En la [ficha de la SEP](https://dgair.sep.gob.mx/ce/duplicado_certificados) hay dos formas de identificar el antecedente. Si conservas una copia del certificado, úsala para la solicitud. Si no, reúne el nombre del plantel, la colonia, localidad o municipio, el estado donde acabaste el nivel y el último año que cursaste. La oficina necesita ubicar el registro escolar; tu domicilio de ahora no reemplaza la ubicación del plantel.
+
+Si hay escuelas con nombres parecidos, [consulta el plantel y su CCT en SIGED](/consultar-cct-escuela-sep/) para distinguirlos. La clave no sustituye los datos que pide la ficha.
 
 La SEP también pide identificación oficial y una copia del [acta de nacimiento](/acta-de-nacimiento/) o documento equivalente. Incluye la [CURP](/curp/) si cuentas con ella. Si el certificado se solicita para un menor o acudirá alguien en nombre del titular, pregunta antes de ir qué identificación y documento de representación recibe esa oficina.
 

@@ -61,7 +61,7 @@ export const INSTITUCIONES: Institucion[] = [
     nombreCompleto: 'Secretaría de Educación Pública',
     descripcion: 'Atiende cédulas profesionales, certificados de estudios y revalidaciones.',
     sitioOficial: 'https://www.gob.mx/sep',
-    tramites: ['cedula-profesional', 'revalidacion-estudios-sep', 'duplicado-certificado-primaria-secundaria', 'consultar-rvoe-sep'],
+    tramites: ['cedula-profesional', 'revalidacion-estudios-sep', 'duplicado-certificado-primaria-secundaria', 'consultar-rvoe-sep', 'consultar-calificaciones-sep-siged', 'consultar-cct-escuela-sep', 'validar-certificado-estudios-sep'],
   },
   {
     slug: 'consar',

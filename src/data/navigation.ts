@@ -158,6 +158,9 @@ export const CATEGORIAS: TramiteCategoria[] = [
       { nombre: 'Visa de trabajo para México', slug: 'visa-de-trabajo-mexico', live: true },
       { nombre: 'Duplicado de certificado de primaria o secundaria', slug: 'duplicado-certificado-primaria-secundaria', live: true },
       { nombre: 'Consultar RVOE de la SEP', slug: 'consultar-rvoe-sep', live: true },
+      { nombre: 'Consulta de calificaciones de la SEP en SIGED', slug: 'consultar-calificaciones-sep-siged', live: true },
+      { nombre: 'Consulta de la clave CCT de una escuela', slug: 'consultar-cct-escuela-sep', live: true },
+      { nombre: 'Validación de certificados de estudios en la SEP', slug: 'validar-certificado-estudios-sep', live: true },
     ],
   },
   {
