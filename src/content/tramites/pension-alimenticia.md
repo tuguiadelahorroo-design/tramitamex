@@ -1,183 +1,135 @@
 ---
 titulo: Pensión alimenticia
-tituloLargo: 'Pensión alimenticia en México: cómo solicitarla, requisitos y monto 2026'
-tituloSeo: 'Pensión alimenticia: requisitos y monto 2026'
-descripcion: 'Cómo solicitar pensión alimenticia en México: qué son los alimentos, quién puede pedirla, vías (convenio o juicio), requisitos y la Defensoría gratuita.'
-resumen: 'La pensión alimenticia garantiza alimentos, salud, educación, vivienda y vestido a quien tiene derecho a recibirlos. Te explicamos qué cubre, quién puede pedirla, las vías para tramitarla (convenio voluntario o juicio ante el Juez de lo Familiar) y cómo acceder a la Defensoría Pública gratuita si no puedes pagar un abogado.'
+tituloLargo: 'Cómo solicitar pensión alimenticia en México: documentos y monto'
+tituloSeo: 'Cómo solicitar pensión alimenticia en México'
+descripcion: 'Revisa dónde solicitar pensión alimenticia, qué documentos reunir, cómo se fija el monto y qué hacer si ya existe un convenio u orden de pago.'
+resumen: 'Para solicitar pensión alimenticia, consulta a la Defensoría Pública o al juzgado familiar competente en tu entidad. Si no hay acuerdo, pregunta cómo presentar la solicitud y pedir alimentos provisionales. Si ya existe un convenio o una resolución que no se cumple, lleva ese documento para revisar cómo exigir el pago.'
 categoria: 'Patrimonio y legal'
 institucion: 'gobiernos-estatales'
 nivel: 'Estatal (judicial)'
-costo: 'El juicio causa gastos de abogado; la Defensoría de Oficio es gratuita'
-modalidad: 'Presencial (convenio o juicio familiar)'
-tiempo: 'Variable: la pensión provisional puede fijarse en días; el juicio tarda meses'
-urlOficial: 'https://www.gob.mx/difnacional/acciones-y-programas/asistencia-juridica-en-materia-familiar'
-urlOficialTexto: 'Asistencia Jurídica en Materia Familiar — Sistema Nacional DIF'
-actualizado: 2026-06-22
+costo: 'Hay orientación pública gratuita; confirma el alcance de la representación'
+modalidad: 'Según la sede y el caso: convenio formalizado o vía judicial'
+tiempo: 'Depende de la entidad y del procedimiento'
+urlOficial: 'https://www.gob.mx/difnacional/acciones-y-programas/asistencia-juridica-en-materia-familiar?idiom=es'
+urlOficialTexto: 'Consultar la orientación familiar del DIF Nacional'
+actualizado: 2026-12-01
 publicado: 2026-06-22
 destacado: false
 orden: 61
 revisadoPor: 'el equipo editorial de TramitaMex'
 pasos:
-  - titulo: 'Identifica tu situación'
-    detalle: 'Define quién tiene derecho a los alimentos (hija, hijo, cónyuge, etc.) y quién está obligado a darlos. Reúne datos del deudor: dónde vive, dónde trabaja y, si es posible, cuánto gana.'
-  - titulo: 'Elige la vía: convenio o juicio'
-    detalle: 'Si hay acuerdo, pueden firmar un convenio ante el DIF, un notario o un juez para darle validez. Si no hay acuerdo o no se cumple, procede demandar ante el Juez de lo Familiar.'
-  - titulo: 'Busca asesoría legal'
-    detalle: 'Acude a la Defensoría Pública (Defensoría de Oficio) de tu estado o a la asistencia jurídica del DIF. Es gratuita para quien no puede pagar un abogado particular.'
-  - titulo: 'Reúne los documentos'
-    detalle: 'Junta actas de nacimiento o de matrimonio, identificaciones y cualquier prueba de los ingresos del deudor y de los gastos de quien recibirá la pensión.'
-  - titulo: 'Presenta la solicitud o demanda'
-    detalle: 'Con tu abogado o defensor, se presenta el convenio para su aprobación o la demanda de alimentos ante el juzgado familiar competente.'
-  - titulo: 'Pensión provisional y resolución'
-    detalle: 'Al admitir la demanda, el juez puede fijar una pensión provisional para cubrir necesidades inmediatas. Tras el juicio, dicta la sentencia con el monto definitivo.'
+  - titulo: 'Ubica el juzgado o la Defensoría que puede atenderte'
+    detalle: 'Explica dónde vive quien necesita los alimentos y, si lo sabes, dónde vive la otra persona. Pide que te indiquen la sede competente y si aplica la normativa local o el Código Nacional.'
+  - titulo: 'Indica si ya hay convenio o resolución'
+    detalle: 'Lleva el documento y el número de expediente si existen. Si ya se fijó una pensión y no la han pagado, pregunta cómo exigir su cumplimiento antes de iniciar otro trámite.'
+  - titulo: 'Organiza los documentos disponibles'
+    detalle: 'Reúne identificación, actas que acrediten el vínculo y comprobantes de gastos. Si no tienes recibos de nómina de la otra persona, indica qué datos lícitos tienes de su trabajo o ingresos.'
+  - titulo: 'Pregunta por alimentos provisionales si hace falta'
+    detalle: 'Si no hay acuerdo y necesitas apoyo urgente, pregunta al juzgado o a la Defensoría cómo solicitar una medida provisional y qué datos hacen falta en tu caso.'
 relacionados:
   - divorcio
   - acta-de-nacimiento
   - acta-de-matrimonio
 faq:
-  - pregunta: '¿Qué cubre la pensión alimenticia?'
-    respuesta: 'Por "alimentos" la ley entiende mucho más que la comida: incluye salud, educación, vivienda, vestido y, tratándose de menores, los gastos para su sano desarrollo y esparcimiento. Por eso la pensión cubre todo lo indispensable para la subsistencia y el bienestar de quien la recibe.'
-  - pregunta: '¿Quién puede solicitar la pensión alimenticia?'
-    respuesta: 'Principalmente las hijas e hijos a través de quien ejerce su guarda y custodia, pero también puede corresponder al cónyuge o concubino en ciertos casos, a ascendientes (padres o abuelos) y a otras personas que la ley reconoce. La obligación recae en quien tiene el deber de dar alimentos según el parentesco.'
-  - pregunta: '¿Es obligatorio ir a juicio para obtener la pensión?'
-    respuesta: 'No necesariamente. Si ambas partes están de acuerdo, pueden firmar un convenio ante el DIF, un notario o un juez. El juicio ante el Juez de lo Familiar procede cuando no hay acuerdo o cuando un convenio previo no se cumple.'
-  - pregunta: '¿Cómo se decide el monto de la pensión?'
-    respuesta: 'No existe un porcentaje único nacional. El juez fija el monto en proporción a la capacidad económica del deudor y a las necesidades de quien recibe los alimentos. Puede expresarse como porcentaje del ingreso, una cantidad fija o en relación con el salario mínimo, y varía según el caso y el estado.'
-  - pregunta: '¿Qué pasa si no tengo dinero para pagar un abogado?'
-    respuesta: 'Puedes acudir a la Defensoría Pública (Defensoría de Oficio) de tu estado o a la asistencia jurídica del Sistema Nacional DIF, que ofrecen orientación y representación gratuita en materia familiar para personas sin recursos suficientes. Los requisitos varían por entidad.'
-  - pregunta: '¿Qué hago si el deudor no paga la pensión?'
-    respuesta: 'Puedes solicitar al juez medidas de cumplimiento, como el descuento directo del salario vía nómina (el patrón está obligado a retener cuando hay orden judicial) o el establecimiento de una garantía. Acude a tu abogado o defensor para promover ante el juzgado.'
-  - pregunta: '¿La pensión se actualiza con el tiempo?'
-    respuesta: 'Sí. Las sentencias suelen prever que la pensión se ajuste conforme aumenten los ingresos del deudor o el salario mínimo. Cualquier modificación (aumento o reducción) debe solicitarse formalmente ante el juez y justificarse con un cambio real de las circunstancias.'
-  - pregunta: '¿Puede pedirse pensión mientras dura el juicio?'
-    respuesta: 'Sí. Al admitir la demanda, la autoridad judicial puede fijar una pensión alimenticia provisional para atender las necesidades inmediatas mientras el juicio avanza y se dicta la sentencia definitiva.'
+  - pregunta: '¿Tengo que estar casada o divorciarme para pedir alimentos para mi hijo?'
+    respuesta: 'El derecho de tu hija o hijo no depende de que sus padres se hayan casado o divorciado. La autoridad revisa el vínculo y la representación. Si la filiación no consta en el acta, pide asesoría sobre cómo acreditarla.'
+  - pregunta: '¿Puedo solicitarla si no tengo el recibo de nómina de la otra persona?'
+    respuesta: 'No des por hecho que es un documento indispensable. Explica qué información tienes y pregunta qué puede requerir el juzgado. Donde aplica el Código Nacional, su artículo 563 prevé que la autoridad pueda pedir apoyo para investigar la capacidad económica.'
+  - pregunta: '¿Existe un porcentaje fijo por cada hijo?'
+    respuesta: 'No hay un porcentaje nacional por hijo. Se valoran las necesidades de quien recibe, los recursos disponibles y las reglas aplicables al caso.'
+  - pregunta: '¿Puedo pedir apoyo mientras se resuelve el juicio?'
+    respuesta: 'Puedes preguntar por alimentos provisionales. La autoridad decide si procede según la documentación, las necesidades y las reglas procesales que apliquen.'
+  - pregunta: '¿La orientación gratuita incluye a un abogado para todo el juicio?'
+    respuesta: 'No siempre. Una institución puede orientarte o canalizarte; para representarte puede pedir requisitos adicionales. Confirma si ofrece patrocinio en tu asunto y en qué etapa.'
+  - pregunta: '¿Tengo que iniciar otra demanda si ya hay una sentencia y no me pagan?'
+    respuesta: 'Antes de abrir otro trámite, consulta cómo hacer valer la sentencia o el convenio. Lleva el expediente, los comprobantes de pagos recibidos y el registro de las fechas pendientes.'
 fuentes:
-  - titulo: 'Asistencia Jurídica en Materia Familiar — Sistema Nacional DIF (gob.mx)'
-    url: 'https://www.gob.mx/difnacional/acciones-y-programas/asistencia-juridica-en-materia-familiar'
-  - titulo: 'Código Nacional de Procedimientos Civiles y Familiares (Cámara de Diputados)'
+  - titulo: 'Asistencia jurídica en materia familiar (Sistema Nacional DIF)'
+    url: 'https://www.gob.mx/difnacional/acciones-y-programas/asistencia-juridica-en-materia-familiar?idiom=es'
+  - titulo: 'Ley General de los Derechos de Niñas, Niños y Adolescentes, artículo 103'
+    url: 'https://www.diputados.gob.mx/LeyesBiblio/pdf/LGDNNA.pdf'
+  - titulo: 'Código Nacional de Procedimientos Civiles y Familiares, segundo transitorio y artículos 562 a 569'
     url: 'https://www.diputados.gob.mx/LeyesBiblio/pdf/CNPCF.pdf'
-  - titulo: 'Patrocinio Jurídico en Materia Familiar — DIF Ciudad de México'
+  - titulo: 'Mediación familiar (Centro de Justicia Alternativa del Poder Judicial de CDMX)'
+    url: 'https://poderjudicialcdmx.gob.mx/cja/mediacion-familiar-2/'
+  - titulo: 'Patrocinio jurídico en materia familiar (DIF Ciudad de México)'
     url: 'https://www.dif.cdmx.gob.mx/servicios/servicio/patrocinio-juridico-en-materia-familiar'
-  - titulo: 'Instituto de la Defensoría Pública del Estado de México'
-    url: 'https://idp.edomex.gob.mx/'
+  - titulo: 'Atención de juicios de alimentos (Consejería Jurídica del Estado de México)'
+    url: 'https://consejeriajuridica.edomex.gob.mx/faqs'
+  - titulo: 'Código Civil del Estado de México, artículos 4.130, 4.135 y 4.138'
+    url: 'https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/cod/vig/codvig001.pdf'
+  - titulo: 'Ley Federal del Trabajo, artículos 110, fracción V, y 112'
+    url: 'https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf'
 ---
 
 ## Qué es la pensión alimenticia
 
-La **pensión alimenticia** es la cantidad que una persona obligada por ley (el **deudor alimentario**) debe entregar de forma periódica a quien tiene derecho a recibirla (el **acreedor alimentario**) para cubrir sus necesidades básicas. Aunque se le llame "alimenticia", en el lenguaje jurídico mexicano los **alimentos** abarcan mucho más que la comida.
+Es una forma de cumplir la obligación de cubrir necesidades de una persona que tiene derecho a recibir alimentos. Esta guía se centra en cómo pedirlos para hijas e hijos en México. Si quien los solicita es una persona adulta, por ejemplo una expareja o un ascendiente, confirma con la Defensoría qué reglas se aplican a su vínculo y circunstancias.
 
-El concepto legal de "alimentos" comprende **todo lo indispensable para la subsistencia y el bienestar** de una persona: la alimentación, la **salud** y atención médica, la **educación**, la **vivienda** y el **vestido**. Tratándose de niñas, niños y adolescentes, también incluye los gastos necesarios para su sano desarrollo, e incluso el esparcimiento.
-
-> [!NOTA]
-> Este es un artículo **informativo**. TramitaMex es un sitio independiente y no es una institución gubernamental ni un despacho de abogados. No ofrecemos asesoría legal sobre casos individuales: para tu situación concreta acude a la Defensoría Pública de tu estado, al DIF o al Poder Judicial estatal.
+Las reglas para reconocer la obligación y el procedimiento para reclamarla no son lo mismo. El [Código Nacional de Procedimientos Civiles y Familiares](https://www.diputados.gob.mx/LeyesBiblio/pdf/CNPCF.pdf) se implementa de forma gradual por declaratoria. Pregunta qué norma procesal aplica en tu entidad y en tu expediente, en especial si ya hay un juicio abierto.
 
 ## Qué cubre: el concepto de "alimentos"
 
-Cuando un juez fija una pensión, busca que esa cantidad permita cubrir el conjunto de necesidades del acreedor. En términos generales, los alimentos incluyen:
+Para niñas, niños y adolescentes, el [artículo 103 de la Ley General de sus Derechos](https://www.diputados.gob.mx/LeyesBiblio/pdf/LGDNNA.pdf) abarca necesidades que van más allá de la comida: vivienda, ropa, educación, atención médica y recreación. Para una primera asesoría, es útil anotar los gastos por concepto y distinguir los recurrentes, como transporte escolar, de los que ocurren una sola vez, como la compra de útiles.
 
-- **Alimentación**: la comida y nutrición de la persona.
-- **Salud**: gastos médicos, medicinas y, en su caso, atención especializada.
-- **Educación**: colegiaturas, útiles y lo necesario para una formación adecuada.
-- **Vivienda**: el lugar donde habita la persona acreedora.
-- **Vestido**: la ropa y calzado.
-- **Sano desarrollo y esparcimiento** (para menores de edad).
-
-Por eso la pensión no es un "extra", sino un derecho orientado a garantizar el **bienestar integral** de quien la recibe.
+No es necesario estimar una cantidad sin respaldo. Lleva lo que puedas documentar y señala qué gastos aún no puedes acreditar.
 
 ## Quién puede pedirla y quién está obligado
 
-El derecho a recibir alimentos y la obligación de darlos nacen del **parentesco**, el **matrimonio** o el **concubinato**. Las personas que con más frecuencia tienen derecho a una pensión son:
+El vínculo con quien debe dar alimentos y la forma de representar a una niña, niño o adolescente son puntos que revisa la autoridad. Ten a la mano el [acta de nacimiento](/acta-de-nacimiento/). Si el vínculo no aparece en el registro o hay dudas sobre quién puede presentar la solicitud, pregunta cómo acreditarlo.
 
-- **Hijas e hijos**, especialmente menores de edad, a través de quien ejerce su **guarda y custodia**. También pueden tener derecho los hijos mayores de edad que estudian o que no pueden valerse por sí mismos.
-- El **cónyuge o concubino** que, en ciertos casos previstos por la ley, lo necesita.
-- **Ascendientes** (padres, abuelos) cuando no pueden cubrir sus propias necesidades.
-- Otras personas a quienes la ley reconoce este derecho.
-
-La **obligación** de dar alimentos recae, según el caso, en el padre o la madre, el cónyuge, los hijos respecto de sus padres y, en general, en los parientes que la ley señala. Es una obligación **recíproca**: quien los da puede, llegado el caso, pedirlos.
-
-> [!IMPORTANTE]
-> La pensión alimenticia es un **derecho de quien la recibe**, no un favor de quien la paga. Las niñas, niños y adolescentes tienen una protección reforzada: su interés superior orienta las decisiones del juez.
+No tienes que divorciarte para preguntar por alimentos para tus hijos. Si estás en un [procedimiento de divorcio](/divorcio/), lleva el número de expediente y pregunta si corresponde plantear la pensión allí, en lugar de abrir otro asunto. Para derechos propios del cónyuge, concubinato u otros parientes, revisa el código aplicable; no se resuelven con la misma lista de documentos.
 
 ## Vías para tramitarla: convenio o juicio
 
-Existen, a grandes rasgos, dos caminos para establecer una pensión alimenticia. Elegir el adecuado depende de si hay acuerdo entre las partes.
+- **Si hay acuerdo y es seguro dialogar**, pregunta si un centro de justicia alternativa o el juzgado puede formalizarlo. Aclara cómo dejar por escrito el monto, la periodicidad, el medio de pago y qué hacer si hay incumplimiento. Un acuerdo informal no tiene por fuerza el mismo mecanismo de ejecución que un convenio formalizado.
+- **Si no hay acuerdo o necesitas una medida provisional**, pide orientación sobre la vía ante el juzgado familiar. El DIF o la Defensoría pueden orientar o, según sus reglas, prestar representación. Eso no significa que todas sus oficinas aprueben convenios.
+- **Si ya hay resolución o convenio que no se cumple**, muestra ese documento al defensor o al juzgado. Pregunta cómo pedir cumplimiento en el expediente existente antes de iniciar otro procedimiento.
 
-| Aspecto | Convenio voluntario | Juicio ante Juez de lo Familiar |
-|---|---|---|
-| Cuándo conviene | Hay acuerdo sobre monto y forma de pago | No hay acuerdo, o el convenio no se cumple |
-| Ante quién | DIF, notario o juez (para validarlo) | Juzgado de lo Familiar competente |
-| Duración | Relativamente rápido | Variable; suele tardar meses |
-| Costo | Menor; puede apoyarte el DIF | Gastos de abogado (gratis con Defensoría) |
-| Resultado | Acuerdo con validez legal | Sentencia que obliga a las partes |
-
-En el **convenio voluntario**, ambas partes acuerdan el monto, la periodicidad y la forma de pago, y lo firman ante una autoridad que le da validez (el DIF, un notario o el juez). En el **juicio**, cuando no hay acuerdo, el acreedor presenta una **demanda de alimentos** ante el Juez de lo Familiar, que resolverá lo que corresponda.
-
-Una figura clave del juicio son las **medidas provisionales**: al admitir la demanda, el juez puede fijar de inmediato una **pensión provisional** para cubrir las necesidades urgentes del acreedor mientras se desarrolla el proceso y se dicta la sentencia definitiva.
+Si hay violencia, amenazas o riesgo al contactar a la otra persona, no empieces por negociar a solas. Díselo al personal de atención y pregunta por la vía judicial y medidas de protección. Cuando aplica el Código Nacional, su artículo 569 contempla medidas de protección y de alimentos.
 
 ## La Defensoría de Oficio es gratuita
 
-No necesitas pagar un abogado particular para iniciar tu trámite. Tanto la **Defensoría Pública** (también llamada **Defensoría de Oficio**) de cada estado como la **asistencia jurídica del Sistema Nacional DIF** brindan **orientación y representación gratuita** en materia familiar, incluidos los asuntos de pensión alimenticia.
+Pide primero orientación a la Defensoría Pública de tu entidad o consulta la [asistencia familiar del Sistema Nacional DIF](https://www.gob.mx/difnacional/acciones-y-programas/asistencia-juridica-en-materia-familiar?idiom=es). Pregunta si el servicio solo orienta o si puede representarte y qué condiciones te van a pedir. La gratuidad de la orientación o del patrocinio aplicable no significa que copias u otros trámites externos sean siempre gratuitos.
 
-> [!CONSEJO]
-> Si no puedes pagar un abogado, acude a la **Defensoría Pública de tu estado** o a la **asistencia jurídica del DIF**. El servicio es **gratuito** para personas sin recursos suficientes. Cada entidad fija sus propios requisitos (por lo general piden identificación y acreditar que no se cuenta con ingresos altos), así que confirma los de tu localidad.
-
-Estas instancias te ayudan a preparar la demanda o el convenio, a reunir los documentos y, en muchos casos, a representarte durante el proceso. Es la mejor opción si los recursos económicos son una preocupación.
+Por ejemplo, el [DIF de Ciudad de México](https://www.dif.cdmx.gob.mx/servicios/servicio/patrocinio-juridico-en-materia-familiar) publica su servicio de patrocinio en materia familiar. En el Estado de México, la [Consejería Jurídica](https://consejeriajuridica.edomex.gob.mx/faqs) indica que no se requiere estudio socioeconómico para el patrocinio de un juicio de alimentos. Eso no elimina los demás requisitos ni es una regla para el resto del país.
 
 ## Requisitos y documentos típicos
 
-Los requisitos exactos varían según el estado, la institución y si vas por convenio o por juicio. De manera general, conviene tener a la mano:
+Para consultar tu caso, prepara lo que ya tengas:
 
-- **Actas del Registro Civil**: [acta de nacimiento](/acta-de-nacimiento/) de las hijas o hijos (para acreditar el parentesco) y, en su caso, [acta de matrimonio](/acta-de-matrimonio/).
-- **Identificación oficial** vigente de quien solicita.
-- **Datos del deudor**: nombre completo, domicilio y, de ser posible, dónde trabaja.
-- **Pruebas de los ingresos del deudor**: recibos de nómina, comprobantes o cualquier dato sobre su capacidad económica.
-- **Pruebas de los gastos del acreedor**: comprobantes de escuela, renta, gastos médicos, etc.
+- Identificación y actas que ayuden a acreditar el vínculo o la representación. Si el asunto depende de un matrimonio, también puede ser útil el [acta de matrimonio](/acta-de-matrimonio/).
+- Nombre y datos de localización de la otra persona, si los conoces y puedes obtenerlos sin exponerte.
+- Relación de gastos, con comprobantes disponibles de vivienda, escuela y salud.
+- Convenio, resolución, número de expediente y comprobantes de pago si ya se fijó una pensión.
 
-> [!DATO]
-> Para fijar el monto, el juzgado puede ordenar un **estudio socioeconómico** de ambas partes, a cargo de personal de trabajo social, con el fin de conocer la capacidad del deudor y las necesidades del acreedor.
+No es una lista nacional de requisitos. Si no sabes dónde trabaja la otra persona o no tienes su recibo de nómina, explica qué información tienes. Cuando rige el Código Nacional, su artículo 563 permite pedir apoyo a autoridades fiscales para indagar capacidad económica. Pregunta a tu defensor cómo se aplica en tu caso.
 
 ## Cómo se determina el monto
 
-Una de las preguntas más frecuentes es **cuánto** corresponde de pensión. La respuesta honesta es que **no existe un porcentaje único** aplicable en todo el país. El juez fija la cantidad atendiendo a dos elementos centrales:
+No existe una cantidad fija ni un porcentaje nacional por hijo. Se valoran las necesidades de quien recibe los alimentos y las posibilidades de quienes deben proporcionarlos, conforme a la ley aplicable. Como ejemplo, el [Código Civil del Estado de México](https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/cod/vig/codvig001.pdf) contempla la proporcionalidad de los alimentos en su artículo 4.138.
 
-1. La **posibilidad** de quien debe darlos (su capacidad económica e ingresos).
-2. La **necesidad** de quien debe recibirlos (sus gastos de vida).
-
-El monto puede expresarse de distintas formas: como un **porcentaje del ingreso** del deudor, como una **cantidad fija** en pesos o **en relación con el salario mínimo**. Como depende de cada caso y de la legislación de cada estado, dos familias en situaciones distintas pueden tener montos muy diferentes.
-
-> [!NOTA]
-> Las pensiones suelen incluir una cláusula de **actualización**: se ajustan conforme aumentan los ingresos del deudor o el salario mínimo. Cualquier cambio posterior —aumento o reducción— debe pedirse ante el juez y justificarse con un cambio real de circunstancias.
+Antes de usar un porcentaje que viste en internet, revisa con la Defensoría qué ingresos y qué gastos pueden acreditarse. Si ya tienes un convenio o sentencia, lee qué dice sobre ajustes. Si las circunstancias cambian, pregunta cómo pedir una modificación formal en el expediente; no cambies el monto por tu cuenta.
 
 ## Paso a paso general
 
-Aunque cada caso es distinto, el camino habitual para solicitar una pensión alimenticia es:
-
-1. **Identifica** quién tiene derecho a los alimentos y quién está obligado a darlos, y reúne los datos del deudor.
-2. **Elige la vía**: convenio (si hay acuerdo) o juicio (si no lo hay o no se cumple lo pactado).
-3. **Busca asesoría** en la Defensoría Pública de tu estado o en la asistencia jurídica del DIF.
-4. **Reúne los documentos**: actas, identificaciones y pruebas de ingresos y gastos.
-5. **Presenta** el convenio para su aprobación o la demanda ante el Juez de lo Familiar.
-6. Si vas a juicio, el juez puede fijar una **pensión provisional** y, al final, dictar la **sentencia** con el monto definitivo.
-
-En cuanto a **tiempos**, una pensión **provisional** puede fijarse en cuestión de días tras admitirse la demanda, mientras que el **juicio** hasta la sentencia definitiva puede tardar varios meses, dependiendo de la carga del juzgado y de la complejidad del caso.
+1. **Confirma la sede.** En la Defensoría o Poder Judicial de tu entidad, pregunta qué juzgado debe atenderte, qué documentos admite y si hay cita o canal en línea.
+2. **Explica desde el inicio si es una solicitud nueva o un incumplimiento.** Si ya hay expediente, lleva su número. Si hay un acuerdo posible, pide que te indiquen dónde formalizarlo.
+3. **Si necesitas una pensión provisional**, pregunta cómo solicitarla y qué información tienes que aportar. El artículo 562 del Código Nacional prevé esta medida al admitir la solicitud cuando se acredita la obligación, en los asuntos en que rige ese código. Obtener la medida y recibir el primer pago no son lo mismo.
+4. **Guarda constancias y revisa notificaciones.** Conserva el acuse, los datos del expediente y los comprobantes de pago. No hay un plazo nacional para que toda demanda termine en sentencia.
 
 ## Qué hacer si no se cumple
 
-Si ya existe una resolución u orden judicial y el deudor **no paga**, la ley prevé mecanismos para hacer cumplir la obligación:
+Lleva al juzgado o a la Defensoría la resolución o el convenio que fijó la pensión. Prepara una lista con el periodo, la fecha en que debía pagarse y el importe que efectivamente recibiste. Guarda los depósitos si hubo pagos parciales. Así podrán decirte qué corresponde promover en tu expediente.
 
-- **Descuento vía nómina**: cuando hay orden judicial, el **patrón está obligado** a retener del salario del trabajador la cantidad fijada y a entregarla a quien corresponde. La Ley Federal del Trabajo lo establece de forma expresa.
-- **Garantías**: el juez puede ordenar que se constituya una **garantía** para asegurar el pago (por ejemplo, hipoteca, prenda, fianza o depósito), según lo estime conveniente.
-- **Medidas adicionales**: ante el incumplimiento reiterado, existen otras consecuencias legales que el juez puede aplicar a petición de parte.
+Entre las medidas que puede ordenar la autoridad está el descuento de nómina. Los artículos 110, fracción V, y 112 de la [Ley Federal del Trabajo](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf) contemplan el descuento de una pensión decretada por la autoridad competente. No es un cargo que pueda tramitarse directamente ante el empleador sin una orden.
 
-> [!AVISO]
-> Si el deudor deja de pagar, **no esperes**: acude con tu abogado o defensor para promover ante el juzgado las medidas de cumplimiento. Mientras más pronto actúes, mejor se protege el derecho de quien recibe la pensión.
+La [constancia de no deudor alimentario](/constancia-no-deudor-alimentario/) es otro trámite; no sustituye la solicitud de alimentos ni el procedimiento de cumplimiento.
 
 ## Dónde acudir
 
-Para iniciar o resolver un trámite de pensión alimenticia, las instancias oficiales son:
+- **Si no hay acuerdo o ya tienes expediente:** busca al juzgado familiar competente o a la Defensoría Pública de tu entidad.
+- **Si hay acuerdo:** pregunta por el centro de justicia alternativa de tu Poder Judicial. Por ejemplo, el [Centro de Justicia Alternativa de CDMX](https://poderjudicialcdmx.gob.mx/cja/mediacion-familiar-2/) incluye la pensión alimenticia entre los asuntos que puede atender por mediación.
+- **Si no sabes por dónde empezar:** consulta la orientación jurídica del DIF o de la Defensoría. Pide que te indiquen la sede, qué documentos llevar y si ofrecen representación para tu caso.
 
-- **Defensoría Pública / Defensoría de Oficio** de tu estado: orientación y representación gratuita.
-- **Sistema DIF** (nacional, estatal o municipal): asistencia jurídica en materia familiar.
-- **Poder Judicial de tu estado**: los **Juzgados de lo Familiar** que conocen las demandas de alimentos.
-
-Cada entidad federativa tiene su propia legislación familiar y sus propias oficinas. Localiza las de tu estado a través del portal del **Poder Judicial estatal**, del **DIF** o de **gob.mx**, y confirma con ellas los requisitos vigentes para tu caso.
+TramitaMex es un sitio informativo independiente. Esta guía no determina el monto ni sustituye la orientación jurídica para un caso concreto.
