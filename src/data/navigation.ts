@@ -101,6 +101,8 @@ export const CATEGORIAS: TramiteCategoria[] = [
       { nombre: 'ISSSTE', slug: 'issste', live: true },
       { nombre: 'Aborto legal (ILE)', slug: 'aborto-legal', live: true },
       { nombre: 'Cambio de clínica (UMF)', slug: 'cambio-clinica-imss', live: true },
+      { nombre: 'Reimprimir cartilla del IMSS', slug: 'reimprimir-cartilla-imss', live: true },
+      { nombre: 'Reporte Personalizado de Cotización del IMSS', slug: 'reporte-personalizado-cotizacion-imss', live: true },
       { nombre: 'Pensión de viudez y orfandad', slug: 'pension-viudez-orfandad-imss', live: true },
       { nombre: 'Modalidad 40 (continuación voluntaria)', slug: 'modalidad-40-imss', live: true },
       { nombre: 'Seguro de Salud para la Familia', slug: 'seguro-de-salud-para-la-familia', live: true },

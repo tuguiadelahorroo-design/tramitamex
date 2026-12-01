@@ -126,3 +126,4 @@ La constancia es válida **el día en que se emite**, según el IMSS. Si te la p
 ## Una gestión relacionada
 
 - [Cómo solicitar la prórroga del seguro para estudiantes](/prorroga-estudios-imss/).
+- [Reimprimir la carátula de la cartilla del IMSS](/reimprimir-cartilla-imss/) si necesitas recuperar tu consultorio y turno, no comprobar tu vigencia.

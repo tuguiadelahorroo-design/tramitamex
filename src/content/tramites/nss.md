@@ -139,3 +139,5 @@ Si la validación en línea termina correctamente, puedes guardar el documento q
 - **NSS duplicado o registro con datos de otra persona:** consulta la [regularización de datos del asegurado](/correccion-datos-asegurado-imss/). Ten a la mano un documento del IMSS, de una institución pública o de tu empleador donde aparezca el número. Indica si encontraste dos números para que el IMSS determine cuál corresponde.
 - **No recuerdas tu NSS:** consúltalo en línea con tu CURP y correo; no se genera uno nuevo, solo se localiza el que ya tienes.
 - **El portal no acepta el correo:** verifica que esté bien escrito y que tengas acceso. Si indica que está ligado a otro registro y no consigues continuar, consulta al IMSS.
+
+Si ya tienes tu NSS y lo que quieres saber es qué patrón te registró y con qué salario, revisa el [Reporte Personalizado de Cotización del IMSS](/reporte-personalizado-cotizacion-imss/).
