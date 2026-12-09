@@ -77,10 +77,10 @@ La **corrección de actas** es el procedimiento para arreglar **errores o datos 
 
 ## Cuál te toca
 
-| Tipo de error | Camino | Dónde |
-|---|---|---|
-| Ortográfico o mecanográfico (no esencial) | Aclaración administrativa | Registro Civil (Oficina Central) |
-| Dato sustancial (nombre, fecha, sexo, filiación) | Rectificación judicial | Ante un juez (con abogado) |
+- **Error ortográfico o mecanográfico (no esencial):** aclaración administrativa ante el Registro Civil (Oficina Central).
+- **Dato sustancial (nombre, fecha, sexo, filiación):** rectificación judicial ante un juez, con abogado.
+
+Si el error ya figura en el libro del Estado de México, consulta cómo preparar el expediente de [aclaración administrativa de acta en Edomex](/aclaracion-acta-edomex/).
 
 ## Requisitos
 

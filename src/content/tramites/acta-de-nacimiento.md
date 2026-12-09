@@ -130,6 +130,8 @@ Si vas a usarla en el extranjero y te piden apostilla, consulta [dónde apostill
 - **Ya existe un acta en papel, pero sigue sin aparecer:** consulta la [solicitud oficial de captura de un acta existente](https://www.miregistrocivil.gob.mx/public/actas/commons/RequisitosTramites.xhtml?idTramite=4) o contacta al Registro Civil donde se registró el nacimiento. La captura pide archivos del acta y de la identificación vigente del titular. Es otro trámite y su resultado es la confirmación de la captura, no la descarga de la copia certificada.
 - **La vista previa tiene datos incorrectos:** no pagues esperando que se arreglen al descargar. Compara los datos con una copia anterior y revisa cómo pedir la [corrección o aclaración del acta](/correccion-de-actas/).
 
+Si te piden comprobar que no hay un nacimiento inscrito en el Estado de México, consulta la [constancia de no registro](/constancia-no-registro-nacimiento-edomex/). Si el nacimiento ya consta únicamente ante una autoridad extranjera, revisa cuándo corresponde [transcribir el acta en el Registro Civil de Edomex](/transcribir-acta-nacimiento-extranjera-edomex/).
+
 ## Otras gestiones relacionadas
 
 - [Cómo registrar un nacimiento en el Registro Civil](/registro-de-nacimiento/).

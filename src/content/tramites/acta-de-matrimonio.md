@@ -76,6 +76,8 @@ El **acta de matrimonio** es el documento oficial que emite el Registro Civil pa
 - Inscripción de beneficiarios en IMSS, ISSSTE, Afore e Infonavit.
 - Trámites de divorcio (se requiere el acta de matrimonio).
 
+Si todavía no te casas y el trámite será en el Estado de México, consulta [cómo agendar el matrimonio civil en Edomex](/matrimonio-civil-edomex/). Esa cita es para celebrar el matrimonio, no para pedir la copia de un acta existente.
+
 ## Requisitos
 
 - **CURP** de los cónyuges (la forma más rápida de búsqueda).
@@ -94,12 +96,10 @@ Para la copia certificada **en línea no se entregan documentos físicos**; solo
 
 La copia certificada en línea **sí tiene costo** y **varía según la entidad federativa**, porque cada gobierno estatal fija la tarifa. A 2026 el rango aproximado va de **65 a 350 pesos**. Algunos ejemplos de referencia:
 
-| Entidad | Costo aproximado 2026 |
-|---|---|
-| Nuevo León | $70 |
-| Jalisco | $98 |
-| Ciudad de México | $98 – $110 |
-| Yucatán | $312 |
+- **Nuevo León:** $70.
+- **Jalisco:** $98.
+- **Ciudad de México:** $98 a $110.
+- **Yucatán:** $312.
 
 El monto exacto se muestra en el portal una vez que el sistema localiza el registro.
 

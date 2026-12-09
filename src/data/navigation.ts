@@ -57,6 +57,11 @@ export const CATEGORIAS: TramiteCategoria[] = [
       { nombre: 'Acta de divorcio', slug: 'acta-de-divorcio', live: true },
       { nombre: 'Corrección de actas', slug: 'correccion-de-actas', live: true },
       { nombre: 'Registro de nacimiento', slug: 'registro-de-nacimiento', live: true },
+      { nombre: 'Matrimonio civil en Edomex', slug: 'matrimonio-civil-edomex', live: true },
+      { nombre: 'Aclaración administrativa de acta en Edomex', slug: 'aclaracion-acta-edomex', live: true },
+      { nombre: 'Constancia de no registro de nacimiento en Edomex', slug: 'constancia-no-registro-nacimiento-edomex', live: true },
+      { nombre: 'Registro extemporáneo de nacimiento en Edomex', slug: 'registro-extemporaneo-nacimiento-edomex', live: true },
+      { nombre: 'Transcripción de acta de nacimiento extranjera en Edomex', slug: 'transcribir-acta-nacimiento-extranjera-edomex', live: true },
     ],
   },
   {

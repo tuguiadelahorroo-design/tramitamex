@@ -15,6 +15,7 @@ export interface DatosEstado {
   intro: string;
   costos: CostoEstado[];
   portales: PortalEstado[];
+  registroCivil?: string[];
 }
 
 export const DATOS_ESTADO: Record<string, DatosEstado> = {
@@ -35,6 +36,13 @@ export const DATOS_ESTADO: Record<string, DatosEstado> = {
     ],
   },
   'estado-de-mexico': {
+    registroCivil: [
+      'registro-extemporaneo-nacimiento-edomex',
+      'constancia-no-registro-nacimiento-edomex',
+      'transcribir-acta-nacimiento-extranjera-edomex',
+      'aclaracion-acta-edomex',
+      'matrimonio-civil-edomex',
+    ],
     intro:
       'En el Estado de México los trámites vehiculares se hacen en las secretarías de Finanzas y de Movilidad. El Edomex ofrece subsidio del 100% en tenencia para placas recientes y autos por debajo de cierto valor, con fecha límite en el primer trimestre del año.',
     costos: [

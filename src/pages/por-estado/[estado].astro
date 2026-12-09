@@ -4,7 +4,7 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import TramiteCard from '../../components/TramiteCard.astro';
 import { ESTADOS } from '../../data/estados';
 import { GUIAS } from '../../data/guias';
-import { getDatosEstado } from '../../data/estados-datos';
+import { DATOS_ESTADO, getDatosEstado } from '../../data/estados-datos';
 import { getCollection } from 'astro:content';
 
 export async function getStaticPaths() {
@@ -19,14 +19,21 @@ const datos = getDatosEstado(estado.slug);
 const tramites = (await getCollection('tramites')).sort(
   (a, b) => a.data.orden - b.data.orden
 );
+const tramitesPorId = new Map(tramites.map((tramite) => [tramite.id, tramite]));
+const registroCivil = (datos?.registroCivil ?? []).flatMap((slug) => {
+  const tramite = tramitesPorId.get(slug);
+  return tramite ? [tramite] : [];
+});
+const slugsLocales = new Set(Object.values(DATOS_ESTADO).flatMap((d) => d.registroCivil ?? []));
+const tramitesGenerales = tramites.filter((t) => !slugsLocales.has(t.id));
 
 // Estatales/municipales = el costo/portal/requisitos los define cada entidad o municipio.
 // Federales = se hacen igual en todo el país.
 const esLocal = (nivel: string) => /estatal|municipal/.test(nivel.toLowerCase());
-const estatales = tramites.filter((t) => esLocal(t.data.nivel));
-const federales = tramites.filter((t) => !esLocal(t.data.nivel));
+const estatales = tramitesGenerales.filter((t) => esLocal(t.data.nivel));
+const federales = tramitesGenerales.filter((t) => !esLocal(t.data.nivel));
 
-const tramitesPagina = [...estatales, ...federales];
+const tramitesPagina = [...registroCivil, ...estatales, ...federales];
 const jsonLd = [
   {
     '@context': 'https://schema.org',
@@ -72,6 +79,22 @@ const jsonLd = [
   </section>
 
   <div class="container section">
+    {registroCivil.length > 0 && (
+      <section class="block" aria-labelledby="registro-civil">
+        <h2 id="registro-civil">Registro Civil en {estado.nombre}</h2>
+        <p class="block-sub">
+          Consulta qué hacer si un nacimiento quedó sin registrar, si necesitas corregir un acta
+          o si vas a casarte por el civil.
+        </p>
+        <div class="fed-grid">
+          {registroCivil.map((t) => (
+            <a class="fed-link" href={`/${t.id}/`}>
+              <span class="fed-name">{t.data.titulo}</span>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
     {
       datos && (
         <section class="datos-estado">
@@ -236,10 +259,11 @@ const jsonLd = [
   /* Federales: enlaces compactos */
   .fed-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 0.6rem; }
   .fed-link {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 0.5rem;
+    display: grid;
+    align-content: start;
+    gap: 0.2rem;
+    min-width: 0;
+    overflow-wrap: anywhere;
     padding: 0.7rem 0.9rem;
     background: var(--color-surface);
     border: 1px solid var(--color-border);
@@ -250,7 +274,7 @@ const jsonLd = [
   }
   .fed-link:hover { border-color: var(--color-primary-tint); transform: translateY(-2px); }
   .fed-name { font-weight: var(--weight-medium); font-size: var(--text-sm); }
-  .fed-costo { font-size: var(--text-xs); color: var(--color-text-faint); flex-shrink: 0; }
+  .fed-costo { font-size: var(--text-xs); color: var(--color-text-faint); }
 
   /* Guías */
   .guias-row { display: flex; flex-wrap: wrap; gap: 0.5rem; }

@@ -71,11 +71,9 @@ Es la **inscripción de tu bebé en el Registro Civil**. Con ella obtiene su **[
 
 ## Cuánto cuesta
 
-| Concepto | Costo |
-|---|---|
-| **Registro** en el Registro Civil | **Gratis** |
-| **Primera copia certificada** del acta | **Gratis** |
-| Copias adicionales | Según la tarifa de tu estado |
+- **Registro en el Registro Civil:** gratis.
+- **Primera copia certificada del acta:** gratis.
+- **Copias adicionales:** según la tarifa de tu estado.
 
 > [!AVISO]
 > Algunos servicios extra, como el **registro a domicilio**, pueden tener costo según el estado. El registro en la oficina y la primera copia **no deben cobrarse**.
@@ -120,6 +118,8 @@ En la CDMX también existe la opción de **solicitar el registro a domicilio** d
 ## Si se te pasó el plazo
 
 Todavía puedes registrar a tu hijo o hija, pero como **registro extemporáneo**, que normalmente pide **más documentos** y, en algunos casos, la presentación de la persona a registrar.
+
+Para una primera inscripción tardía ante el Registro Civil del Estado de México, revisa los [requisitos del registro extemporáneo en Edomex](/registro-extemporaneo-nacimiento-edomex/).
 
 En la Ciudad de México, el DIF ofrece el servicio **"Oye"**, de apoyo **gratuito** para el registro extemporáneo de niñas, niños y adolescentes nacidos en la capital. Otros estados tienen programas parecidos; pregunta en tu Registro Civil o en el DIF estatal.
 
