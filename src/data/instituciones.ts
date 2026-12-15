@@ -97,7 +97,7 @@ export const INSTITUCIONES: Institucion[] = [
     descripcion:
       'Emiten trámites locales: licencia de conducir, placas, tenencia, verificación y predial. Cada estado tiene su propia autoridad y tarifas.',
     sitioOficial: 'https://www.gob.mx/tramites',
-    tramites: ['licencia-de-conducir', 'licencia-digital', 'placas', 'tarjeta-de-circulacion', 'tenencia', 'verificacion-vehicular', 'holograma-00', 'pagar-multa-transito', 'baja-de-placas', 'apostilla-de-documentos', 'testamento', 'predial', 'cambio-de-propietario-vehicular', 'pension-alimenticia', 'matrimonio-civil-edomex', 'aclaracion-acta-edomex', 'constancia-no-registro-nacimiento-edomex', 'registro-extemporaneo-nacimiento-edomex', 'transcribir-acta-nacimiento-extranjera-edomex', 'escrituracion', 'divorcio'],
+    tramites: ['licencia-de-conducir', 'licencia-digital', 'placas', 'tarjeta-de-circulacion', 'tenencia', 'verificacion-vehicular', 'holograma-00', 'pagar-multa-transito', 'baja-de-placas', 'apostilla-de-documentos', 'testamento', 'predial', 'cambio-de-propietario-vehicular', 'pension-alimenticia', 'matrimonio-civil-edomex', 'aclaracion-acta-edomex', 'constancia-no-registro-nacimiento-edomex', 'registro-extemporaneo-nacimiento-edomex', 'transcribir-acta-nacimiento-extranjera-edomex', 'escrituracion', 'divorcio', 'registro-de-nacimiento-morelos', 'registro-extemporaneo-nacimiento-morelos', 'constancia-inexistencia-nacimiento-morelos', 'captura-acta-morelos', 'inscribir-nacimiento-eeuu-morelos'],
   },
   {
     slug: 'sedena',

@@ -132,6 +132,8 @@ Si vas a usarla en el extranjero y te piden apostilla, consulta [dónde apostill
 
 Si te piden comprobar que no hay un nacimiento inscrito en el Estado de México, consulta la [constancia de no registro](/constancia-no-registro-nacimiento-edomex/). Si el nacimiento ya consta únicamente ante una autoridad extranjera, revisa cuándo corresponde [transcribir el acta en el Registro Civil de Edomex](/transcribir-acta-nacimiento-extranjera-edomex/).
 
+En Morelos, si la oficialía confirma que el acta existe en papel, revisa la [captura del acta en el Registro Civil](/captura-acta-morelos/). Si la autoridad te pide acreditar que no encontró un registro, consulta cómo pedir la [constancia de inexistencia de nacimiento en Morelos](/constancia-inexistencia-nacimiento-morelos/).
+
 ## Otras gestiones relacionadas
 
 - [Cómo registrar un nacimiento en el Registro Civil](/registro-de-nacimiento/).

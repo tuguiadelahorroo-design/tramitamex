@@ -19,6 +19,26 @@ export interface DatosEstado {
 }
 
 export const DATOS_ESTADO: Record<string, DatosEstado> = {
+  morelos: {
+    registroCivil: [
+      'registro-de-nacimiento-morelos',
+      'registro-extemporaneo-nacimiento-morelos',
+      'constancia-inexistencia-nacimiento-morelos',
+      'captura-acta-morelos',
+      'inscribir-nacimiento-eeuu-morelos',
+    ],
+    intro:
+      'Si necesitas un acta de nacimiento en Morelos, confirma primero si el nacimiento ya se inscribió. El Registro Civil atiende por vías distintas el primer registro, la captura de un acta existente y la inscripción de un acta extranjera.',
+    costos: [
+      { tramite: 'Primer registro de nacimiento y primera copia certificada', detalle: 'Sin costo' },
+      { tramite: 'Captura de un acta por el canal estatal SG/DGRC/23', detalle: 'Sin costo según la ficha estatal' },
+    ],
+    portales: [
+      { nombre: 'Directorio de oficialías del Registro Civil', url: 'https://www.morelos.gob.mx/informacion-de-interes/oficialias-direccion-general-del-registro-civil' },
+      { nombre: 'Dirección General del Registro Civil', url: 'https://www.morelos.gob.mx/sitios/contacto/direccion-general-del-registro-civil' },
+      { nombre: 'Sede estatal para la captura de actas', url: 'https://digital.morelos.gob.mx/tramites/captura-validacion-de-actos-del-estado-civil-de-las-personas--OSlJ' },
+    ],
+  },
   cdmx: {
     intro:
       'En la Ciudad de México los trámites vehiculares y el Registro Civil se gestionan en los portales del gobierno capitalino. La CDMX reintrodujo la licencia permanente y exenta la tenencia si pagas el refrendo a tiempo y tu auto no rebasa el tope de valor.',

@@ -121,11 +121,15 @@ Todavía puedes registrar a tu hijo o hija, pero como **registro extemporáneo**
 
 Para una primera inscripción tardía ante el Registro Civil del Estado de México, revisa los [requisitos del registro extemporáneo en Edomex](/registro-extemporaneo-nacimiento-edomex/).
 
+Si el trámite corresponde a Morelos, consulta cómo [registrar a un bebé en Morelos](/registro-de-nacimiento-morelos/) y qué confirmar para el [primer registro fuera del plazo](/registro-extemporaneo-nacimiento-morelos/).
+
 En la Ciudad de México, el DIF ofrece el servicio **"Oye"**, de apoyo **gratuito** para el registro extemporáneo de niñas, niños y adolescentes nacidos en la capital. Otros estados tienen programas parecidos; pregunta en tu Registro Civil o en el DIF estatal.
 
 ## Si tu bebé nació en el extranjero
 
 Si al menos uno de los padres es mexicano, puedes registrarlo en el **consulado de México** que corresponda. Así obtiene su acta mexicana y queda acreditada su **[doble nacionalidad](/doble-nacionalidad/)**. Para empezar, saca una **[cita en el consulado](/cita-consulado-mexicano/)**.
+
+Si ya hay un acta estadounidense y harás el trámite ante una oficialía de Morelos, consulta cómo [inscribir un nacimiento registrado en Estados Unidos](/inscribir-nacimiento-eeuu-morelos/).
 
 ## Después del registro
 
